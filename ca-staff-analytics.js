@@ -82,4 +82,26 @@
       /* ignore */
     }
   };
+
+  /** Visible reminder while Staff mode is on (no analytics sent). */
+  function staffModeBanner() {
+    if (!global.__caSkipAnalytics || !global.document || !global.document.body) return;
+    if (global.document.getElementById('ca-staff-mode-banner')) return;
+    var bar = global.document.createElement('div');
+    bar.id = 'ca-staff-mode-banner';
+    bar.setAttribute('role', 'status');
+    bar.textContent =
+      'Staff mode: visits are not sent to GA4 or GoatCounter. Turn off → staff-analytics.html?mode=off';
+    bar.style.cssText =
+      'position:fixed;bottom:12px;right:12px;z-index:99999;max-width:20rem;padding:8px 12px;font:12px/1.4 system-ui,sans-serif;background:#0f0f0f;color:#f2f1ec;border-radius:6px;opacity:.92;box-shadow:0 2px 8px rgba(0,0,0,.25);';
+    global.document.body.appendChild(bar);
+  }
+
+  if (global.__caSkipAnalytics) {
+    if (global.document.readyState === 'loading') {
+      global.document.addEventListener('DOMContentLoaded', staffModeBanner);
+    } else {
+      staffModeBanner();
+    }
+  }
 })(window);
