@@ -1,7 +1,7 @@
 /**
  * Conduit Asia — skip GA4 + GoatCounter for site maintenance (localStorage ca_staff=1).
- * Enable:  ?ca_staff=1  on any page, or staff-analytics.html?on=1
- * Disable: ?ca_staff=0  or staff-analytics.html?off=1
+ * Enable:  ?ca_staff=1  on any page, or staff-analytics.html?mode=on
+ * Disable: ?ca_staff=0  or staff-analytics.html?mode=off
  */
 (function (global) {
   'use strict';
@@ -37,6 +37,8 @@
 
   global.caLoadGa4 = function (measurementId) {
     if (global.__caSkipAnalytics || !measurementId) return;
+    if (global.__caGa4MeasurementId === measurementId) return;
+    global.__caGa4MeasurementId = measurementId;
     var s = global.document.createElement('script');
     s.async = true;
     s.src =

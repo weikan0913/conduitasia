@@ -17,7 +17,8 @@
   <p><a href="/">Back to home</a></p>
   <script>
     (function () {
-      var mode = new URLSearchParams(location.search).get('mode');
+      var params = new URLSearchParams(location.search);
+      var mode = params.get('mode') || (params.get('on') === '1' ? 'on' : params.get('off') === '1' ? 'off' : null);
       var msg = document.getElementById('msg');
       try {
         if (mode === 'on') {
