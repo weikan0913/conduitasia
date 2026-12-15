@@ -1,5 +1,66 @@
 /* Conduit Asia — shared visual layer (palette-only accents) */
 
+/* Minimal typographic & brand lockups */
+.tor-lockup {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 10px;
+    padding: 7px 14px;
+    border: 1px solid rgba(136, 136, 128, 0.25);
+    background: rgba(15, 15, 15, 0.45);
+    margin-bottom: 18px;
+}
+.tor-mark {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 17px;
+    font-weight: 400;
+    letter-spacing: 3.5px;
+    color: #F2F1EC;
+    line-height: 1;
+}
+.tor-by {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 10px;
+    font-weight: 400;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #7D6B8A;
+    line-height: 1;
+}
+.fti-lockup {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 18px;
+}
+.fti-lockup-logo {
+    width: 46px;
+    height: 46px;
+    border-radius: 6px;
+    border: 1px solid rgba(136, 136, 128, 0.22);
+    object-fit: cover;
+    flex-shrink: 0;
+}
+.fti-lockup-text {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+.fti-lockup-title {
+    font-family: 'Playfair Display', 'Noto Serif SC', Georgia, serif;
+    font-size: 18px;
+    font-weight: 400;
+    color: #F2F1EC;
+    line-height: 1.2;
+}
+.fti-lockup-sub {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 10px;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    color: #888880;
+}
+
 @media (prefers-reduced-motion: reduce) {
     .cn-masthead-accent .conduit-line-anim {
         animation: none !important;
@@ -66,13 +127,13 @@
     font-size: clamp(13px, 1.5vw, 15px);
     font-weight: 400;
     letter-spacing: 0.02em;
-    color: rgba(15, 15, 15, 0.42);
+    color: rgba(15, 15, 15, 0.72);
     white-space: nowrap;
 }
 
 .media-strip .outlet-word,
 .media-band .outlet-word {
-    color: rgba(15, 15, 15, 0.45);
+    color: rgba(15, 15, 15, 0.72);
 }
 
 .outlet-row-label {

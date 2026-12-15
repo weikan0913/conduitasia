@@ -102,6 +102,7 @@
             --mid-gray: #888880;
             --dusty-violet: #7D6B8A;
             --text-light: #F2F1EC;
+            --text-secondary: #B8B7B0;
             --text-dark: #0F0F0F;
             --text-muted: #888880;
         }
@@ -136,10 +137,23 @@
         .nav-link, .nav-contact { font-size: 13px; letter-spacing: 1px; color: var(--mid-gray); text-decoration: none; transition: color 0.3s ease; }
         .nav-link:hover, .nav-contact:hover { color: var(--dusty-violet); }
 
-        .masthead { max-width: 1200px; margin: 0 auto; padding: 140px 48px 32px; }
-        .masthead-tagline { font-size: 14px; letter-spacing: 4px; text-transform: uppercase; color: var(--dusty-violet); margin-bottom: 28px; }
-        .masthead h1 { font-family: 'Playfair Display', serif; font-weight: 400; font-size: clamp(28px, 3.6vw, 42px); line-height: 1.25; color: var(--text-light); margin-bottom: 20px; max-width: 760px; }
-        .masthead p { max-width: 620px; font-size: 16px; line-height: 1.8; color: var(--mid-gray); }
+        .masthead { max-width: 1200px; margin: 0 auto; padding: 136px 48px 40px; }
+        .masthead-grid { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(260px, 0.65fr); gap: 56px; align-items: end; }
+        .masthead-tagline { font-size: 14px; letter-spacing: 4px; text-transform: uppercase; color: var(--dusty-violet); margin-bottom: 24px; }
+        .masthead h1 { font-family: 'Playfair Display', serif; font-weight: 400; font-size: clamp(28px, 3.6vw, 42px); line-height: 1.24; color: var(--text-light); margin-bottom: 20px; max-width: 760px; }
+        .masthead p { max-width: 620px; font-size: 16px; line-height: 1.8; color: var(--text-secondary); }
+        .masthead-brief {
+            background: var(--card-dark);
+            border: 1px solid rgba(136, 136, 128, 0.18);
+            padding: 28px 28px 24px;
+        }
+        .masthead-brief .divider { margin-bottom: 16px; }
+        .masthead-brief-label { font-size: 10px; font-weight: 500; letter-spacing: 3px; text-transform: uppercase; color: var(--dusty-violet); margin-bottom: 18px; }
+        .masthead-brief-list { display: flex; flex-direction: column; gap: 14px; }
+        .masthead-brief-item { padding-top: 12px; border-top: 1px solid rgba(136, 136, 128, 0.14); }
+        .masthead-brief-item:first-child { padding-top: 0; border-top: none; }
+        .masthead-brief-key { display: block; font-size: 10px; letter-spacing: 2px; text-transform: uppercase; color: var(--mid-gray); margin-bottom: 3px; }
+        .masthead-brief-val { display: block; font-size: 14px; line-height: 1.5; color: var(--text-light); }
         .hero-actions { margin-top: 28px; display: flex; flex-wrap: wrap; align-items: center; gap: 14px 24px; }
         .hero-cta-primary {
             display: inline-block; font-size: 13px; letter-spacing: 1.5px; text-transform: uppercase;
@@ -148,8 +162,8 @@
         }
         .hero-cta-primary:hover { opacity: 0.92; color: var(--text-light); }
         .hero-cta-secondary {
-            font-size: 14px; color: var(--mid-gray); text-decoration: none;
-            border-bottom: 1px solid rgba(136, 136, 128, 0.4); transition: color 0.3s ease, border-color 0.3s ease;
+            font-size: 14px; color: var(--text-secondary); text-decoration: none;
+            border-bottom: 1px solid rgba(184, 183, 176, 0.35); transition: color 0.3s ease, border-color 0.3s ease;
         }
         .hero-cta-secondary:hover { color: var(--text-light); border-bottom-color: var(--dusty-violet); }
 
@@ -189,18 +203,18 @@
         .judgment-outro a:hover { color: var(--dusty-violet); border-bottom-color: var(--dusty-violet); }
         .judgment-header .divider { margin-bottom: 24px; }
         .judgment-header .section-label { margin-bottom: 14px; }
-        .judgment-intro { font-size: 15px; line-height: 1.8; color: var(--mid-gray); max-width: 640px; }
+        .judgment-intro { font-size: 15px; line-height: 1.8; color: var(--text-secondary); max-width: 640px; }
         .judgment-intro a,
         .judgment-intro a:link,
         .judgment-intro a:visited,
         .judgment-intro a:active,
         .judgment-intro a:any-link {
-            color: var(--mid-gray);
+            color: var(--text-light);
             text-decoration: none;
-            border-bottom: 1px solid rgba(136, 136, 128, 0.35);
+            border-bottom: 1px solid rgba(242, 241, 236, 0.35);
             transition: color 0.3s ease, border-color 0.3s ease;
         }
-        .judgment-intro a:hover { color: var(--text-light); border-bottom-color: var(--dusty-violet); }
+        .judgment-intro a:hover { color: var(--dusty-violet); border-bottom-color: var(--dusty-violet); }
 
         .fti-feature { margin-bottom: 36px; max-width: 920px; }
         .fti-feature-main {
@@ -253,40 +267,46 @@
         h3.judgment-title { font-family: 'Playfair Display', serif; font-weight: 400; font-size: clamp(22px, 1.9vw, 26px); line-height: 1.25; margin: 0 0 14px; }
         h3.judgment-title a { color: var(--text-light); text-decoration: none; transition: color 0.3s ease; }
         h3.judgment-title a:hover { color: var(--dusty-violet); }
-        .judgment-card p { font-size: 15px; line-height: 1.75; color: var(--mid-gray); flex: 1; margin-bottom: 24px; }
-        .judgment-source { font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; color: rgba(136, 136, 128, 0.8); text-decoration: none; padding-top: 16px; border-top: 1px solid rgba(136, 136, 128, 0.2); transition: color 0.3s ease; }
+        .judgment-card p { font-size: 15px; line-height: 1.75; color: var(--text-secondary); flex: 1; margin-bottom: 24px; }
+        .judgment-source { font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; color: rgba(184, 183, 176, 0.85); text-decoration: none; padding-top: 16px; border-top: 1px solid rgba(136, 136, 128, 0.2); transition: color 0.3s ease; }
         .judgment-source:hover { color: var(--dusty-violet); }
 
-        .uses { max-width: 1200px; margin: 0 auto; padding: 48px 48px 72px; }
-        .uses-header { margin-bottom: 44px; }
+        .uses { max-width: 1200px; margin: 0 auto; padding: 56px 48px 72px; }
+        .uses-header { margin-bottom: 40px; }
         .uses-header .divider { margin-bottom: 24px; }
         .uses-header .section-label { margin-bottom: 0; }
-        .uses-intro { max-width: 720px; font-size: 16px; line-height: 1.85; color: var(--mid-gray); margin-top: 22px; }
-        .uses-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; }
-        .uses-grid-three { grid-template-columns: 1fr; gap: 2px; }
-        .uses-after { max-width: 720px; margin-top: 40px; }
-        .uses-after p { font-size: 15px; line-height: 1.85; color: var(--mid-gray); margin-bottom: 18px; }
+        .uses-intro { max-width: 720px; font-size: 16px; line-height: 1.85; color: var(--text-secondary); margin-top: 22px; }
+        .uses-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+        .uses-grid-three { grid-template-columns: repeat(2, 1fr); gap: 20px; }
+        .uses-after { max-width: 720px; margin-top: 36px; }
+        .uses-after p { font-size: 15px; line-height: 1.85; color: var(--text-secondary); margin-bottom: 18px; }
         .uses-after strong { color: rgba(242, 241, 236, 0.92); font-weight: 500; }
         .uses-links { display: flex; flex-wrap: wrap; gap: 20px 28px; margin-top: 8px; }
-        .use-card { background: var(--card-dark); padding: 44px 40px; display: flex; flex-direction: column; }
-        .use-card h3 { font-family: 'Playfair Display', serif; font-weight: 400; font-size: 24px; line-height: 1.3; color: var(--text-light); margin-bottom: 16px; }
-        .use-card p { font-size: 15px; line-height: 1.8; color: var(--mid-gray); margin-bottom: 18px; }
-        .use-card p:last-of-type { flex: 1; margin-bottom: 28px; }
+        .use-card { background: var(--card-dark); border: 1px solid rgba(136, 136, 128, 0.14); padding: 38px 36px; display: flex; flex-direction: column; transition: border-color 0.3s ease; }
+        .use-card:hover { border-color: rgba(125, 107, 138, 0.45); }
+        .use-card-wide { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.35fr); gap: 16px 44px; align-items: start; }
+        .use-card-wide .use-card-head h3 { margin-bottom: 12px; }
+        .use-card h3 { font-family: 'Playfair Display', serif; font-weight: 400; font-size: 22px; line-height: 1.32; color: var(--text-light); margin-bottom: 14px; }
+        .use-card p { font-size: 15px; line-height: 1.8; color: var(--text-secondary); margin-bottom: 18px; }
+        .use-card p:last-of-type { flex: 1; margin-bottom: 0; }
         .use-link { display: inline-block; align-self: flex-start; font-size: 13px; letter-spacing: 2px; text-transform: uppercase; color: var(--text-light); text-decoration: none; padding-bottom: 4px; border-bottom: 1px solid var(--dusty-violet); transition: color 0.3s ease; }
         .use-link:hover { color: var(--dusty-violet); }
-        .use-card .engagement-formats { font-size: 13px; line-height: 1.75; color: rgba(136, 136, 128, 0.95); margin-top: 4px; }
-        .tor-panel { max-width: 1200px; margin: 0 auto; padding: 48px 48px 72px; }
-        .tor-panel-inner { background: var(--card-dark); padding: 48px 44px; max-width: 820px; border: 1px solid rgba(136, 136, 128, 0.18); }
-        .tor-panel h3 { font-family: 'Playfair Display', serif; font-weight: 400; font-size: clamp(24px, 3vw, 32px); line-height: 1.3; color: var(--text-light); margin: 16px 0 18px; }
-        .tor-panel p { font-size: 15px; line-height: 1.85; color: var(--mid-gray); margin-bottom: 16px; max-width: 720px; }
-        .tor-panel .tor-note { font-size: 14px; line-height: 1.8; color: rgba(136, 136, 128, 0.95); margin-top: 20px; padding-top: 20px; border-top: 1px solid rgba(136, 136, 128, 0.15); }
-        .why-panel { max-width: 1200px; margin: 0 auto; padding: 48px 48px 88px; }
-        .why-panel-inner { max-width: 760px; }
+        .use-card .engagement-formats { font-size: 13px; line-height: 1.75; color: var(--mid-gray); margin-top: 12px; }
+        .tor-panel { max-width: 1200px; margin: 0 auto; padding: 32px 48px 72px; }
+        .tor-panel-inner { background: var(--card-dark); padding: 48px 44px; border: 1px solid rgba(136, 136, 128, 0.18); display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.85fr); gap: 48px; align-items: start; }
+        .tor-panel h3 { font-family: 'Playfair Display', serif; font-weight: 400; font-size: clamp(24px, 2.8vw, 30px); line-height: 1.3; color: var(--text-light); margin: 16px 0 18px; }
+        .tor-panel p { font-size: 15px; line-height: 1.85; color: var(--text-secondary); margin-bottom: 0; }
+        .tor-panel .tor-note { font-size: 14px; line-height: 1.8; color: var(--text-secondary); padding-left: 36px; border-left: 1px solid rgba(136, 136, 128, 0.2); }
+        .tor-note a, .home-cta-inner a, .footer-compliance a { color: var(--text-light); text-decoration: none; border-bottom: 1px solid rgba(242, 241, 236, 0.35); transition: color 0.3s ease, border-color 0.3s ease; }
+        .tor-note a:hover, .home-cta-inner a:hover, .footer-compliance a:hover { color: var(--dusty-violet); border-bottom-color: var(--dusty-violet); }
+        .why-panel { max-width: 1200px; margin: 0 auto; padding: 32px 48px 80px; }
+        .why-panel-inner { max-width: none; }
+        .why-panel .divider { margin-bottom: 20px; }
         .why-panel h2.section-label { margin-bottom: 36px; }
-        .why-item { padding: 28px 0; border-top: 1px solid rgba(136, 136, 128, 0.2); }
-        .why-item:last-child { border-bottom: 1px solid rgba(136, 136, 128, 0.2); }
+        .why-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 36px 56px; }
+        .why-item { padding: 24px 0 0; border-top: 1px solid rgba(136, 136, 128, 0.2); }
         .why-item h3 { font-family: 'Playfair Display', serif; font-weight: 400; font-size: 20px; line-height: 1.35; color: var(--text-light); margin-bottom: 12px; }
-        .why-item p { font-size: 15px; line-height: 1.85; color: var(--mid-gray); max-width: 720px; }
+        .why-item p { font-size: 15px; line-height: 1.85; color: var(--text-secondary); }
 
         .about-inner { max-width: 1200px; margin: 0 auto; padding: 100px 48px; }
         .about .section-label { color: var(--dusty-violet); }
@@ -297,17 +317,20 @@
         .about-text a:hover { color: var(--dusty-violet); }
         .about-compliance { margin-top: 36px; padding-top: 24px; border-top: 1px solid rgba(136, 136, 128, 0.2); font-size: 13px; line-height: 1.75; color: rgba(136, 136, 128, 0.9); max-width: 680px; }
 
-        .home-cta { max-width: 1200px; margin: 0 auto; padding: 0 48px 72px; }
-        .home-cta-inner { max-width: 720px; padding-top: 40px; border-top: 1px solid rgba(136, 136, 128, 0.2); }
+        .closing-grid { max-width: 1200px; margin: 0 auto; padding: 64px 48px 40px; display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: start; }
+        .home-cta { padding: 0; }
+        .home-cta-inner { padding-top: 28px; border-top: 1px solid rgba(136, 136, 128, 0.2); }
+        .home-cta-inner .divider { margin-bottom: 20px; }
         .home-cta-inner h2.section-label { margin: 0 0 14px; }
-        .home-cta-inner p { font-size: 15px; line-height: 1.85; color: var(--mid-gray); margin-bottom: 22px; max-width: 640px; }
+        .home-cta-inner p { font-size: 15px; line-height: 1.85; color: var(--text-secondary); margin-bottom: 18px; }
 
-        .faq { max-width: 1200px; margin: 0 auto; padding: 0 48px 56px; }
-        .faq-header { margin-bottom: 40px; max-width: 720px; }
-        .faq-header .divider { margin-bottom: 24px; }
-        .faq-list { max-width: 720px; display: flex; flex-direction: column; gap: 36px; }
+        .faq { padding: 0; }
+        .faq-inner { padding-top: 28px; border-top: 1px solid rgba(136, 136, 128, 0.2); }
+        .faq-header { margin-bottom: 24px; }
+        .faq-header .divider { margin-bottom: 20px; }
+        .faq-list { display: flex; flex-direction: column; gap: 28px; }
         .faq-item h3 { font-family: 'Playfair Display', serif; font-weight: 400; font-size: 22px; line-height: 1.35; color: var(--text-light); margin-bottom: 12px; }
-        .faq-item p { font-size: 15px; line-height: 1.8; color: var(--mid-gray); max-width: 640px; }
+        .faq-item p { font-size: 15px; line-height: 1.8; color: var(--text-secondary); }
         .faq-item a { color: var(--text-light); text-decoration: none; border-bottom: 1px solid rgba(242, 241, 236, 0.35); transition: color 0.3s ease, border-color 0.3s ease; }
         .faq-item a:hover { color: var(--dusty-violet); border-bottom-color: var(--dusty-violet); }
 
@@ -319,11 +342,21 @@
         .footer-contact a:hover { color: var(--dusty-violet); }
         .footer-bottom { display: flex; justify-content: space-between; align-items: flex-end; padding-top: 32px; border-top: 1px solid rgba(136, 136, 128, 0.15); }
         .footer-locations { font-size: 13px; color: var(--mid-gray); letter-spacing: 0.5px; }
-        .footer-compliance { margin-top: 32px; font-size: 11px; line-height: 1.7; color: rgba(136, 136, 128, 0.9); max-width: 720px; }
-        .footer-legal { margin-top: 20px; font-size: 11px; color: rgba(136, 136, 128, 0.5); }
+        .footer-compliance { margin-top: 32px; font-size: 11px; line-height: 1.7; color: var(--mid-gray); max-width: 720px; }
+        .footer-legal { margin-top: 20px; font-size: 11px; color: rgba(184, 183, 176, 0.6); }
 
-        .fade-in { opacity: 0; transform: translateY(20px); transition: opacity 0.8s ease, transform 0.8s ease; }
+        .fade-in { opacity: 0; transform: translateY(14px); transition: opacity 0.7s ease, transform 0.7s ease; }
         .fade-in.visible { opacity: 1; transform: translateY(0); }
+
+        @media (max-width: 960px) {
+            .masthead-grid { grid-template-columns: 1fr; gap: 36px; }
+            .uses-grid-three { grid-template-columns: 1fr; }
+            .use-card-wide { grid-column: auto; grid-template-columns: 1fr; gap: 0; }
+            .tor-panel-inner { grid-template-columns: 1fr; gap: 28px; }
+            .tor-panel .tor-note { padding-left: 0; border-left: none; padding-top: 20px; border-top: 1px solid rgba(136, 136, 128, 0.15); }
+            .why-grid { grid-template-columns: 1fr; gap: 28px; }
+            .closing-grid { grid-template-columns: 1fr; gap: 44px; padding: 48px 24px 32px; }
+        }
 
         @media (max-width: 768px) {
             nav { padding: 18px 20px; }
@@ -343,8 +376,11 @@
             .uses { padding: 60px 24px; }
             .uses-grid { grid-template-columns: 1fr; }
             .use-card { padding: 32px 24px; }
+            .tor-panel { padding: 24px 24px 48px; }
+            .tor-panel-inner { padding: 32px 24px; }
+            .why-panel { padding: 24px 24px 56px; }
             .about-inner { padding: 60px 24px; }
-            .faq { padding: 0 24px 60px; }
+            .closing-grid { padding: 48px 24px 24px; }
             footer { padding: 60px 24px; }
             .footer-top { flex-direction: column; gap: 32px; }
             .footer-bottom { flex-direction: column; align-items: flex-start; gap: 24px; }
@@ -378,13 +414,39 @@
 
     <main id="main">
     <header class="masthead">
-        <div class="masthead-tagline">Asia. From the Inside.</div>
-        <h1>We help sport and lifestyle brands succeed in Asia, from the operating side.</h1>
-        <p>Conduit Asia is a founder-led boutique advisory firm focused on sport, footwear, outdoor, and lifestyle, serving clients from Hong Kong and Shanghai.</p>
-        <p style="margin-top:18px">Sustained brand growth is never a single-variable game. It requires aligning consumer insight with commercial discipline. We connect cultural trends, consumer sentiment, and brand positioning directly to assortment architecture, channel structure, pricing logic, and transaction diligence. We work with leadership teams and investors on high-stakes commercial decisions that hold up in the market.</p>
-        <div class="hero-actions fade-in">
-            <a href="/services.html" class="hero-cta-primary" data-track="route-services">Explore Services and How We Work &rarr;</a>
-            <a href="/insights.html" class="hero-cta-secondary">Read <em>From the Inside</em> &rarr;</a>
+        <div class="masthead-grid">
+            <div class="masthead-main">
+                <div class="masthead-tagline">Asia. From the Inside.</div>
+                <h1>We help sport and lifestyle brands succeed in Asia, from the operating side.</h1>
+                <p>Conduit Asia is a founder-led boutique advisory firm focused on sport, footwear, outdoor, and lifestyle, serving clients from Hong Kong and Shanghai.</p>
+                <p style="margin-top:18px">Sustained brand growth is never a single-variable game. It requires aligning consumer insight with commercial discipline. We connect cultural trends, consumer sentiment, and brand positioning directly to assortment architecture, channel structure, pricing logic, and transaction diligence. We work with leadership teams and investors on high-stakes commercial decisions that hold up in the market.</p>
+                <div class="hero-actions fade-in">
+                    <a href="/services.html" class="hero-cta-primary" data-track="route-services">Explore Services and How We Work &rarr;</a>
+                    <a href="/insights.html" class="hero-cta-secondary">Read <em>From the Inside</em> &rarr;</a>
+                </div>
+            </div>
+            <aside class="masthead-brief fade-in" aria-label="Firm overview">
+                <div class="divider" aria-hidden="true"></div>
+                <div class="masthead-brief-label">Practice Scope</div>
+                <div class="masthead-brief-list">
+                    <div class="masthead-brief-item">
+                        <span class="masthead-brief-key">Sector Focus</span>
+                        <span class="masthead-brief-val">Sport, Footwear, Outdoor &amp; Lifestyle</span>
+                    </div>
+                    <div class="masthead-brief-item">
+                        <span class="masthead-brief-key">Markets</span>
+                        <span class="masthead-brief-val">Greater China, Japan, Korea, SEA &amp; Global Entry</span>
+                    </div>
+                    <div class="masthead-brief-item">
+                        <span class="masthead-brief-key">Bases</span>
+                        <span class="masthead-brief-val">Hong Kong &middot; Shanghai</span>
+                    </div>
+                    <div class="masthead-brief-item">
+                        <span class="masthead-brief-key">Public Desk</span>
+                        <span class="masthead-brief-val"><em>From the Inside</em> (Substack)</span>
+                    </div>
+                </div>
+            </aside>
         </div>
     </header>
 
@@ -415,10 +477,12 @@
                 <p>Translation of strategy into regional launch plans, commercial milestones, and partner alignment across priority markets. Day-to-day social operations, creative production, and media buying stay with your internal teams and specialist partners.</p>
                 <p class="engagement-formats"><em>Engagement format:</em> Market Activation Program</p>
             </div>
-            <div class="use-card fade-in">
-                <h3>5. Commercial Narrative for Strategic Windows</h3>
+            <div class="use-card use-card-wide fade-in">
+                <div class="use-card-head">
+                    <h3>5. Commercial Narrative for Strategic Windows</h3>
+                    <p class="engagement-formats"><em>Engagement format:</em> Narrative Mandate</p>
+                </div>
                 <p>Ahead of a global business reset, major sporting cycle, or cross-border transaction, leadership must communicate the logic behind commercial and organizational moves clearly to investors, trade partners, and internal stakeholders. We work privately with senior leadership to build commercial and investor narrative frameworks that translate strategic shifts into clear, credible positioning (scoped offline).</p>
-                <p class="engagement-formats"><em>Engagement format:</em> Narrative Mandate</p>
             </div>
         </div>
         <div class="uses-after fade-in">
@@ -430,12 +494,18 @@
 
     <section class="tor-panel" id="operator-read">
         <div class="tor-panel-inner fade-in">
-            <div class="divider" aria-hidden="true"></div>
-            <h2 class="section-label">Institutional Research</h2>
-            <h3>The Operator Read | Institutional Subscription</h3>
-            <p>A recurring research publication for investment and research teams covering sport, outdoor, and lifestyle in Greater China and global markets. Each issue adds an operator-level interpretation layer on share shift, channel mechanics, and earnings windows beyond raw filings and wire coverage. Issued on a periodic schedule, with limited seats.</p>
-            <p class="tor-note">Separate from our public desk, <em>From the Inside</em>: public analysis examines market mechanisms and disclosed context; <em>The Operator Read</em> is a paid subscription publication for institutional clients.<br><br>
-            <em>Format:</em> The Operator Read subscription. Contact <a href="mailto:wei.kan@conduitasia.com?subject=The%20Operator%20Read%20inquiry">wei.kan@conduitasia.com</a> (institutional inquiries).</p>
+            <div>
+                <div class="divider" aria-hidden="true"></div>
+                <h2 class="section-label">Institutional Research</h2>
+                <div class="tor-lockup" aria-hidden="true">
+                    <span class="tor-mark">TOR</span>
+                    <span class="tor-by">by Conduit Asia</span>
+                </div>
+                <h3>The Operator Read | Institutional Subscription</h3>
+                <p>A recurring research publication for investment and research teams covering sport, outdoor, and lifestyle in Greater China and global markets. Each issue adds an operator-level interpretation layer on share shift, channel mechanics, and earnings windows beyond raw filings and wire coverage. We also welcome bespoke research and custom reports scoped around your team&rsquo;s specific questions, brands, or markets.</p>
+            </div>
+            <p class="tor-note">Separate from our public desk, <em>From the Inside</em>: public analysis examines market mechanisms and disclosed context; <em>The Operator Read</em> delivers recurring institutional briefs and tailored custom reports.<br><br>
+            <em>Format:</em> Subscription or custom report. Contact <a href="mailto:wei.kan@conduitasia.com?subject=The%20Operator%20Read%20inquiry">wei.kan@conduitasia.com</a>.</p>
         </div>
     </section>
 
@@ -443,21 +513,23 @@
         <div class="why-panel-inner fade-in">
             <div class="divider" aria-hidden="true"></div>
             <h2 class="section-label">Why Conduit</h2>
-            <div class="why-item">
-                <h3>Art and science combined</h3>
-                <p>Founder Wei Kan brings 25 years of Asia-Pacific brand management and commercial operating experience, including leading category brand management at Nike Greater China and heading marketing for Converse across Greater China and Korea. We understand both how to build brand equity through cultural and consumer insight, and how distributor economics, mall terms, assortment cadence, and pricing discipline work on the ground. We start with why consumers buy, then define channel architecture and assortment structure.</p>
-            </div>
-            <div class="why-item">
-                <h3>One language across brands and capital</h3>
-                <p>Working with brand leadership and institutional investors alike, we bridge consumer trends, retail floor reality, and investor underwriting.</p>
-            </div>
-            <div class="why-item">
-                <h3>Independent, objective market perspective</h3>
-                <p>Clients engage us for tailored judgment on specific decisions. Our public desk, <em>From the Inside</em>, publishes independent analysis grounded in public data and established frameworks, regularly cited by the <em>Financial Times</em>, <em>Bloomberg</em>, <em>Reuters</em>, <em>The Wall Street Journal</em>, and <em>Nikkei Asia</em>.</p>
-            </div>
-            <div class="why-item">
-                <h3>Strategic clarity with your teams and partners</h3>
-                <p>We work alongside internal leadership, regional operators, and agency partners so priorities stay aligned from strategy through execution, without adding layers or slowing decisions.</p>
+            <div class="why-grid">
+                <div class="why-item">
+                    <h3>Art and science combined</h3>
+                    <p>Founder Wei Kan brings 25 years of Asia-Pacific brand management and commercial operating experience, including leading category brand management at Nike Greater China and heading marketing for Converse across Greater China and Korea. We understand both how to build brand equity through cultural and consumer insight, and how distributor economics, mall terms, assortment cadence, and pricing discipline work on the ground. We start with why consumers buy, then define channel architecture and assortment structure.</p>
+                </div>
+                <div class="why-item">
+                    <h3>One language across brands and capital</h3>
+                    <p>Working with brand leadership and institutional investors alike, we bridge consumer trends, retail floor reality, and investor underwriting.</p>
+                </div>
+                <div class="why-item">
+                    <h3>Independent, objective market perspective</h3>
+                    <p>Clients engage us for tailored judgment on specific decisions. Our public desk, <em>From the Inside</em>, publishes independent analysis grounded in public data and established frameworks, regularly cited by the <em>Financial Times</em>, <em>Bloomberg</em>, <em>Reuters</em>, <em>The Wall Street Journal</em>, and <em>Nikkei Asia</em>.</p>
+                </div>
+                <div class="why-item">
+                    <h3>Strategic clarity with your teams and partners</h3>
+                    <p>We work alongside internal leadership, regional operators, and agency partners so priorities stay aligned from strategy through execution, without adding layers or slowing decisions.</p>
+                </div>
             </div>
         </div>
     </section>
@@ -466,7 +538,14 @@
         <div class="judgment-header fade-in">
             <div class="divider" aria-hidden="true"></div>
             <h2 class="section-label">Latest</h2>
-            <p class="judgment-intro"><em>From the Inside</em> is our editorial desk tracking the sports, outdoor, and lifestyle industry across Asia.</p>
+            <div class="fti-lockup">
+                <img class="fti-lockup-logo" src="/assets/from-the-inside-logo-512.png" alt="From the Inside logo" width="46" height="46">
+                <div class="fti-lockup-text">
+                    <span class="fti-lockup-title">From the Inside</span>
+                    <span class="fti-lockup-sub">Public Editorial Desk</span>
+                </div>
+            </div>
+            <p class="judgment-intro">Our public desk tracking the sports, outdoor, and lifestyle industry across Asia.</p>
             <p class="judgment-intro">Read more on <a href="https://weikan.substack.com" target="_blank" rel="noopener" data-track="out-substack">Substack</a> or explore the <a href="/insights.html">archive</a> &rarr;</p>
         </div>
         <div class="judgment-grid">
@@ -511,27 +590,32 @@
         </div>
     </div>
 
-    <section class="faq" id="faq">
-        <div class="faq-header fade-in">
-            <div class="divider" aria-hidden="true"></div>
-            <h2 class="section-label">FAQ</h2>
-        </div>
-        <div class="faq-list fade-in">
-            <div class="faq-item">
-                <h3>Confidentiality</h3>
-                <p>All client engagements and discussions are treated in strict confidence. Public essays and commentary draw solely on publicly available information and do not reference confidential or non-public details from prior roles or client work.</p>
+    <div class="closing-grid">
+        <section class="faq" id="faq">
+            <div class="faq-inner fade-in">
+                <div class="faq-header">
+                    <div class="divider" aria-hidden="true"></div>
+                    <h2 class="section-label">FAQ</h2>
+                </div>
+                <div class="faq-list">
+                    <div class="faq-item">
+                        <h3>Confidentiality</h3>
+                        <p>Client conversations and project work are kept private as a matter of course. Our public essays draw on open market data and our own operating perspective, so you can explore how we think before ever getting in touch.</p>
+                    </div>
+                </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <section class="home-cta" id="contact">
-        <div class="home-cta-inner fade-in">
-            <h2 class="section-label">Start a Conversation</h2>
-            <p>If you are evaluating market entry, portfolio focus, or commercial execution across Asia, send a brief note outlining the key decision, target markets, and timeline.</p>
-            <p>We review inquiries directly and respond within two business days. Where there is clear alignment, the next step is a focused 30-minute fit call.</p>
-            <p><strong>Direct contact:</strong> <a href="mailto:wei.kan@conduitasia.com">wei.kan@conduitasia.com</a></p>
-        </div>
-    </section>
+        <section class="home-cta" id="contact">
+            <div class="home-cta-inner fade-in">
+                <div class="divider" aria-hidden="true"></div>
+                <h2 class="section-label">Start a Conversation</h2>
+                <p>If you are evaluating market entry, portfolio focus, or commercial execution across Asia, send a brief note outlining the key decision, target markets, and timeline.</p>
+                <p>We review inquiries directly and respond within two business days. Where there is clear alignment, the next step is a focused 30-minute fit call.</p>
+                <p><strong>Direct contact:</strong> <a href="mailto:wei.kan@conduitasia.com">wei.kan@conduitasia.com</a></p>
+            </div>
+        </section>
+    </div>
 
     </main>
 
@@ -564,7 +648,7 @@
         window.addEventListener('scroll', () => { nav.classList.toggle('scrolled', window.scrollY > 60); });
         const observer = new IntersectionObserver((entries) => {
             entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('visible'); });
-        }, { threshold: 0.1 });
+        }, { threshold: 0.02 });
         document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
     </script>
 
