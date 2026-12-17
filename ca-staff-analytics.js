@@ -81,6 +81,14 @@
     } catch (e) {
       /* ignore */
     }
+    try {
+      if (typeof global.gtag === 'function') {
+        var gaName = String(name).replace(/[^a-zA-Z0-9_]/g, '_');
+        global.gtag('event', gaName, { event_category: 'engagement' });
+      }
+    } catch (e) {
+      /* ignore */
+    }
   };
 
   /** Visible reminder while Staff mode is on (no analytics sent). */
