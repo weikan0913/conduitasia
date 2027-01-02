@@ -105,11 +105,69 @@
     global.document.body.appendChild(bar);
   }
 
-  if (global.__caSkipAnalytics) {
-    if (global.document.readyState === 'loading') {
-      global.document.addEventListener('DOMContentLoaded', staffModeBanner);
-    } else {
-      staffModeBanner();
+  /** Unified event tracking + WeChat copy helper across all EN & CN pages (binds once). */
+  global.caBindDefaultTracking = function () {
+    if (global.__caTrackingBound || !global.document) return;
+    global.__caTrackingBound = true;
+
+    function bind(selector, nameOrFn) {
+      global.document.querySelectorAll(selector).forEach(function (el) {
+        el.addEventListener('click', function () {
+          var ev = typeof nameOrFn === 'function' ? nameOrFn(el) : nameOrFn;
+          if (ev) global.caGcEvent(ev);
+        });
+      });
     }
+
+    bind('[data-track]', function (el) { return el.getAttribute('data-track'); });
+    bind('a[href^="mailto:"]:not([data-track])', 'inquiry-email');
+    bind('a[href*="tally.so"]:not([data-track])', 'inquiry-tally');
+    bind('a[href*="linkedin.com"]:not([data-track])', 'out-linkedin');
+    bind('a[href*="lnkd.in"]:not([data-track])', 'out-linkedin');
+    bind('a[href*="substack.com"]:not([data-track])', 'out-substack');
+    bind('a[href*="medium.com"]:not([data-track])', 'out-medium');
+    bind('a[href*="zhihu.com"]:not([data-track])', 'out-zhihu');
+    bind('a[href*="xiaohongshu.com"]:not([data-track])', 'out-xhs');
+    bind(
+      'a[href*="ft.com"]:not([data-track]), a[href*="bloomberg.com"]:not([data-track]), a[href*="wsj.com"]:not([data-track]), a[href*="reuters.com"]:not([data-track]), a[href*="bbc.com"]:not([data-track]), a[href*="nikkei.com"]:not([data-track]), a[href*="cnbc.com"]:not([data-track]), a[href*="jingdaily.com"]:not([data-track]), a[href*="wwd.com"]:not([data-track]), a[href*="fd.nl"]:not([data-track]), a[href*="eeo.com.cn"]:not([data-track]), a[href*="sina.cn"]:not([data-track]), a[href*="mp.weixin.qq.com"]:not([data-track])',
+      'out-media'
+    );
+
+    global.document.querySelectorAll('[data-copy-wechat]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var id = btn.getAttribute('data-copy-wechat') || 'fromtheinside_asia';
+        var orig = btn.textContent;
+        var done = function () {
+          btn.textContent = '已复制 ✓';
+          global.caGcEvent('copy-wechat');
+          global.setTimeout(function () { btn.textContent = orig; }, 2000);
+        };
+        if (global.navigator && global.navigator.clipboard && global.navigator.clipboard.writeText) {
+          global.navigator.clipboard.writeText(id).then(done).catch(done);
+        } else {
+          try {
+            var ta = global.document.createElement('textarea');
+            ta.value = id;
+            ta.style.position = 'fixed';
+            ta.style.opacity = '0';
+            global.document.body.appendChild(ta);
+            ta.select();
+            global.document.execCommand('copy');
+            global.document.body.removeChild(ta);
+          } catch (e) { /* ignore */ }
+          done();
+        }
+      });
+    });
+  };
+
+  if (global.document.readyState === 'loading') {
+    global.document.addEventListener('DOMContentLoaded', function () {
+      if (global.__caSkipAnalytics) staffModeBanner();
+      global.caBindDefaultTracking();
+    });
+  } else {
+    if (global.__caSkipAnalytics) staffModeBanner();
+    global.caBindDefaultTracking();
   }
 })(window);

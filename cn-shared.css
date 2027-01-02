@@ -5,6 +5,8 @@
     --warm-white: #F2F1EC;
     --mid-gray: #888880;
     --dusty-violet: #7D6B8A;
+    --dusty-violet-text: #9E8BB0;
+    --dusty-violet-on-light: #635170;
     --text-light: #F2F1EC;
     --text-secondary: #B8B7B0;
     --text-dark: #0F0F0F;
@@ -32,17 +34,12 @@ body.cn-page a:link, body.cn-page a:visited { color: var(--text-light); }
     border-bottom-color: var(--dusty-violet);
 }
 .logo-mark svg { height: 32px; width: auto; }
-.preview-banner {
-    position: fixed; top: 0; left: 0; right: 0; z-index: 200;
-    background: #3d2f4a; color: #f2f1ec; font-size: 12px; text-align: center;
-    padding: 6px 16px; letter-spacing: 0.04em;
-}
-body.cn-page { padding-top: 28px; }
+body.cn-page { padding-top: 0; }
 body.cn-page.cn-live { padding-top: 0; }
 body.cn-page.cn-live nav.site-nav { top: 0; }
-body.cn-page.cn-live .masthead { padding-top: 100px; }
+body.cn-page.cn-live .masthead { padding-top: 108px; }
 nav.site-nav {
-    position: fixed; top: 28px; left: 0; right: 0; z-index: 100;
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
     padding: 20px 48px;
     display: flex; justify-content: space-between; align-items: center;
     background: rgba(15, 15, 15, 0.95); backdrop-filter: blur(12px);
@@ -54,13 +51,13 @@ nav.site-nav {
 .nav-link:hover, .nav-link.active { color: var(--dusty-violet); }
 .nav-link.active { color: var(--text-light); }
 .masthead { max-width: 1040px; margin: 0 auto; padding: 130px 48px 24px; }
-.masthead-tagline { font-size: 13px; letter-spacing: 4px; color: var(--dusty-violet); margin-bottom: 28px; }
+.masthead-tagline { font-size: 13px; letter-spacing: 4px; color: var(--dusty-violet-text); margin-bottom: 24px; }
 .masthead h1 { font-family: 'Noto Serif SC', serif; font-weight: 400; font-size: clamp(26px, 3.4vw, 38px); line-height: 1.5; margin-bottom: 24px; max-width: 780px; }
 .masthead p, .page-intro { font-size: 16px; color: var(--text-secondary); max-width: 660px; line-height: 2; }
 .masthead p + p, .page-intro p + p { margin-top: 14px; }
 section { max-width: 1040px; margin: 0 auto; padding: 48px 48px 0; }
 .divider { width: 24px; height: 3px; background: var(--dusty-violet); margin-bottom: 22px; }
-.section-label { font-size: 12px; letter-spacing: 4px; color: var(--dusty-violet); margin-bottom: 22px; }
+.section-label { font-size: 12px; letter-spacing: 4px; color: var(--dusty-violet-text); margin-bottom: 22px; }
 .section-body p { font-size: 16px; line-height: 2; color: rgba(242, 241, 236, 0.85); margin-bottom: 18px; max-width: 700px; }
 .svc-block { margin-bottom: 34px; max-width: 700px; }
 .svc-block h3 { font-family: 'Noto Serif SC', serif; font-weight: 500; font-size: 20px; margin-bottom: 10px; }
@@ -82,7 +79,7 @@ section { max-width: 1040px; margin: 0 auto; padding: 48px 48px 0; }
     font-family: 'Noto Sans SC', sans-serif;
     font-size: 12px;
     letter-spacing: 2px;
-    color: var(--dusty-violet);
+    color: var(--dusty-violet-text);
     font-weight: 400;
     margin-right: 14px;
 }
@@ -118,7 +115,7 @@ section { max-width: 1040px; margin: 0 auto; padding: 48px 48px 0; }
 .path-card-meta {
     font-size: 13px;
     line-height: 1.85;
-    color: var(--dusty-violet);
+    color: var(--dusty-violet-text);
     margin-top: 14px;
 }
 .cn-fork {
@@ -169,7 +166,7 @@ section { max-width: 1040px; margin: 0 auto; padding: 48px 48px 0; }
 .media-band .media-intro,
 .media-band .media-intl-note,
 .media-band .media-more { font-size: 16px; line-height: 2; color: var(--text-dark); max-width: 700px; }
-.media-band .section-label { color: var(--dusty-violet); }
+.media-band .section-label { color: var(--dusty-violet-on-light); }
 body.cn-page .media-band a:link,
 body.cn-page .media-band a:visited {
     color: var(--text-dark);
@@ -266,7 +263,7 @@ footer.site-footer { max-width: 1040px; margin: 72px auto 0; padding: 40px 48px 
 .legacy-redirect a { color: var(--dusty-violet); }
 @media (max-width: 720px) { .cta-grid { grid-template-columns: 1fr; } }
 @media (max-width: 640px) {
-    nav.site-nav { padding: 14px 16px; top: 28px; }
+    nav.site-nav { padding: 14px 16px; top: 0; }
     .nav-links { gap: 10px; }
     .nav-link { font-size: 12px; }
     .masthead, section, .media-band-inner, footer.site-footer { padding-left: 24px; padding-right: 24px; }

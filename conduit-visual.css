@@ -24,7 +24,7 @@
     font-weight: 400;
     letter-spacing: 2px;
     text-transform: uppercase;
-    color: #7D6B8A;
+    color: #9E8BB0;
     line-height: 1;
 }
 .fti-lockup {
@@ -141,7 +141,7 @@
     font-size: 10px;
     letter-spacing: 3px;
     text-transform: uppercase;
-    color: #7d6b8a;
+    color: #635170;
     margin-bottom: 4px;
 }
 
@@ -306,7 +306,7 @@
     font-size: 11px;
     letter-spacing: 3px;
     text-transform: uppercase;
-    color: #7d6b8a;
+    color: #9E8BB0;
 }
 
 .inquiry-dock a {
@@ -378,5 +378,438 @@
     .inquiry-dock-label {
         width: 100%;
         text-align: center;
+    }
+}
+
+/* =========================================================
+   Conversion Modules (2027 Q1 Redesign — EN & CN shared)
+   ========================================================= */
+:root {
+    --dusty-violet-text: #9E8BB0;
+    --dusty-violet-on-light: #635170;
+}
+
+.skip-link {
+    position: absolute;
+    left: -9999px;
+    top: auto;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+}
+.skip-link:focus {
+    position: fixed;
+    left: 16px;
+    top: 16px;
+    width: auto;
+    height: auto;
+    padding: 12px 18px;
+    background: #F2F1EC;
+    color: #0F0F0F;
+    font-size: 14px;
+    z-index: 10000;
+    text-decoration: none;
+    border-radius: 2px;
+}
+
+.btn-solid-light {
+    display: inline-block;
+    background: #F2F1EC;
+    color: #0F0F0F !important;
+    padding: 12px 22px;
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 1.4px;
+    text-transform: uppercase;
+    text-decoration: none !important;
+    border: 1px solid #F2F1EC !important;
+    transition: background 0.25s ease, border-color 0.25s ease, color 0.25s ease;
+    cursor: pointer;
+    line-height: 1.3;
+    white-space: nowrap;
+}
+.btn-solid-light:hover {
+    background: #9E8BB0;
+    border-color: #9E8BB0 !important;
+    color: #0F0F0F !important;
+}
+
+.btn-outline-light {
+    display: inline-block;
+    background: transparent;
+    color: #F2F1EC !important;
+    padding: 11px 20px;
+    font-size: 13px;
+    font-weight: 400;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    text-decoration: none !important;
+    border: 1px solid rgba(242, 241, 236, 0.34) !important;
+    transition: border-color 0.25s ease, color 0.25s ease, background 0.25s ease;
+    cursor: pointer;
+    line-height: 1.3;
+    white-space: nowrap;
+}
+.btn-outline-light:hover {
+    border-color: #9E8BB0 !important;
+    color: #9E8BB0 !important;
+    background: rgba(158, 139, 176, 0.06);
+}
+
+.cn-page .btn-solid-light,
+.cn-page .btn-outline-light {
+    letter-spacing: 0.8px;
+    text-transform: none;
+    font-size: 14px;
+    padding: 11px 20px;
+}
+
+/* Q1 2027 Briefing Spotlight Strip */
+.q1-briefing-wrap {
+    max-width: 1200px;
+    margin: 28px auto 0;
+    padding: 0 48px;
+}
+.cn-page .q1-briefing-wrap {
+    max-width: 1040px;
+    padding-top: 28px !important;
+    border-top: none !important;
+}
+.q1-briefing-bar {
+    background: #1A1A1A;
+    border: 1px solid rgba(158, 139, 176, 0.32);
+    border-left: 3px solid #9E8BB0;
+    padding: 24px 28px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px 32px;
+}
+.q1-briefing-copy {
+    flex: 1 1 420px;
+    min-width: 0;
+}
+.q1-briefing-kicker {
+    font-size: 10.5px;
+    font-weight: 500;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    color: #9E8BB0;
+    margin-bottom: 6px;
+}
+.cn-page .q1-briefing-kicker {
+    font-size: 11.5px;
+    letter-spacing: 2px;
+}
+.q1-briefing-title {
+    font-family: 'Playfair Display', 'Noto Serif SC', Georgia, serif;
+    font-size: 20px;
+    font-weight: 400;
+    color: #F2F1EC;
+    line-height: 1.35;
+    margin-bottom: 6px;
+}
+.q1-briefing-desc {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #B8B7B0;
+    margin: 0;
+}
+.q1-briefing-cta {
+    flex-shrink: 0;
+}
+
+/* Buyer Trigger Grid (2x2) */
+.triggers-section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 64px 48px 0;
+}
+.cn-page .triggers-section {
+    max-width: 1040px;
+}
+.triggers-header {
+    margin-bottom: 28px;
+    max-width: 720px;
+}
+.triggers-header .divider {
+    margin-bottom: 20px;
+}
+.triggers-heading {
+    font-family: 'Playfair Display', 'Noto Serif SC', Georgia, serif;
+    font-weight: 400;
+    font-size: clamp(24px, 2.6vw, 32px);
+    line-height: 1.3;
+    color: #F2F1EC;
+    margin-bottom: 10px;
+}
+.triggers-intro {
+    font-size: 15px;
+    line-height: 1.75;
+    color: #B8B7B0;
+}
+.trigger-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+.trigger-card {
+    background: #1A1A1A;
+    border: 1px solid rgba(136, 136, 128, 0.16);
+    padding: 28px 26px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    transition: border-color 0.25s ease;
+}
+.trigger-card:hover {
+    border-color: rgba(158, 139, 176, 0.5);
+}
+.trigger-num {
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #9E8BB0;
+}
+.trigger-card h3 {
+    font-family: 'Playfair Display', 'Noto Serif SC', Georgia, serif;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 1.35;
+    color: #F2F1EC;
+    margin: 0;
+}
+.trigger-card p {
+    font-size: 14.5px;
+    line-height: 1.75;
+    color: #B8B7B0;
+    flex: 1;
+    margin: 0;
+}
+.trigger-link {
+    align-self: flex-start;
+    margin-top: 6px;
+    font-size: 12.5px;
+    letter-spacing: 1px;
+    color: #F2F1EC !important;
+    text-decoration: none !important;
+    border-bottom: 1px solid rgba(158, 139, 176, 0.65) !important;
+    padding-bottom: 2px;
+    transition: color 0.25s ease, border-color 0.25s ease;
+}
+.trigger-link:hover {
+    color: #9E8BB0 !important;
+    border-bottom-color: #9E8BB0 !important;
+}
+
+/* Anonymized Mandate Patterns (3-col) */
+.snapshots-section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 56px 48px 0;
+}
+.cn-page .snapshots-section {
+    max-width: 1040px;
+}
+.snapshots-intro {
+    max-width: 720px;
+    font-size: 15px;
+    line-height: 1.75;
+    color: #B8B7B0;
+    margin-bottom: 26px;
+}
+.snapshot-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+.snapshot-card {
+    background: #161616;
+    border: 1px solid rgba(136, 136, 128, 0.14);
+    border-top: 2px solid #9E8BB0;
+    padding: 26px 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+.snapshot-tag {
+    font-size: 10.5px;
+    font-weight: 500;
+    letter-spacing: 1.8px;
+    text-transform: uppercase;
+    color: #9E8BB0;
+}
+.cn-page .snapshot-tag {
+    font-size: 11.5px;
+    letter-spacing: 1px;
+}
+.snapshot-q {
+    font-family: 'Playfair Display', 'Noto Serif SC', Georgia, serif;
+    font-size: 17.5px;
+    font-weight: 400;
+    line-height: 1.45;
+    color: #F2F1EC;
+    margin: 0;
+}
+.snapshot-out {
+    font-size: 14px;
+    line-height: 1.75;
+    color: #B8B7B0;
+    margin: 0;
+}
+.snapshot-out strong {
+    color: #F2F1EC;
+    font-weight: 500;
+}
+
+/* CN Featured Essays (3-col) */
+.cn-essays-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 20px;
+}
+.cn-essay-card {
+    background: #1A1A1A;
+    border: 1px solid rgba(136, 136, 128, 0.14);
+    border-top: 1px solid rgba(158, 139, 176, 0.45);
+    padding: 24px 22px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    text-decoration: none !important;
+    border-bottom: 1px solid rgba(136, 136, 128, 0.14) !important;
+    transition: border-color 0.25s ease;
+}
+.cn-essay-card:hover {
+    border-color: rgba(158, 139, 176, 0.65) !important;
+}
+.cn-essay-meta {
+    font-size: 11.5px;
+    letter-spacing: 1px;
+    color: #9E8BB0;
+}
+.cn-essay-title {
+    font-family: 'Noto Serif SC', serif;
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #F2F1EC;
+}
+.cn-essay-desc {
+    font-size: 13.5px;
+    line-height: 1.8;
+    color: #B8B7B0;
+    flex: 1;
+}
+.cn-essay-cta {
+    font-size: 12.5px;
+    color: #F2F1EC;
+    margin-top: 4px;
+}
+
+/* 3-Step First Conversation Bar */
+.steps-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin: 22px 0 28px;
+}
+.step-card {
+    background: #161616;
+    border: 1px solid rgba(136, 136, 128, 0.16);
+    padding: 20px 20px 18px;
+}
+.step-num {
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    color: #9E8BB0;
+    margin-bottom: 6px;
+}
+.step-title {
+    font-family: 'Playfair Display', 'Noto Serif SC', Georgia, serif;
+    font-size: 16.5px;
+    font-weight: 400;
+    color: #F2F1EC;
+    line-height: 1.4;
+    margin-bottom: 6px;
+}
+.step-desc {
+    font-size: 13.5px;
+    line-height: 1.7;
+    color: #B8B7B0;
+    margin: 0;
+}
+
+/* Visible Compact FAQ Grid */
+.faq-mini-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px 32px;
+    margin-top: 20px;
+}
+.faq-mini-item h3 {
+    font-family: 'Playfair Display', 'Noto Serif SC', Georgia, serif;
+    font-size: 17px;
+    font-weight: 400;
+    color: #F2F1EC;
+    line-height: 1.4;
+    margin-bottom: 8px;
+}
+.faq-mini-item p {
+    font-size: 14px;
+    line-height: 1.75;
+    color: #B8B7B0;
+    margin: 0;
+}
+
+/* WeChat Inline Copy Button */
+.wechat-copy-btn {
+    display: inline-block;
+    margin-left: 10px;
+    padding: 3px 10px;
+    font-family: inherit;
+    font-size: 12px;
+    color: #F2F1EC;
+    background: transparent;
+    border: 1px solid rgba(158, 139, 176, 0.5);
+    border-radius: 2px;
+    cursor: pointer;
+    vertical-align: middle;
+    transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+.wechat-copy-btn:hover {
+    background: rgba(158, 139, 176, 0.16);
+    border-color: #9E8BB0;
+}
+
+/* Responsive overrides for conversion modules */
+@media (max-width: 960px) {
+    .snapshot-grid,
+    .cn-essays-grid,
+    .faq-mini-grid {
+        grid-template-columns: 1fr;
+    }
+}
+@media (max-width: 820px) {
+    .trigger-grid {
+        grid-template-columns: 1fr;
+    }
+}
+@media (max-width: 768px) {
+    .q1-briefing-wrap,
+    .triggers-section,
+    .snapshots-section {
+        padding-left: 24px;
+        padding-right: 24px;
+    }
+    .q1-briefing-bar {
+        padding: 20px 20px;
+    }
+    .steps-row {
+        grid-template-columns: 1fr;
     }
 }
