@@ -1,7 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2256 382" fill="none" role="img">
   <title>Conduit Asia LinkedIn cover</title>
-  <rect width="2256" height="382" fill="#0F0F0F"/>
-  <text x="1128" y="186" text-anchor="middle" font-family="Didot, 'Playfair Display', Georgia, serif" font-size="96" fill="#F2F1EC">Asia. From the Inside.</text>
-  <rect x="1032" y="222" width="192" height="2.5" fill="#7D6B8A"/>
-  <text x="1128" y="270" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="26" letter-spacing="7" fill="#888880">SPORTS AND LIFESTYLE BRAND STRATEGY</text>
+  <rect width="2256" height="382" fill="#F8F7F3"/>
+  <rect x="0" y="0" width="1849.92" height="12" fill="#164231"/>
+  <rect x="1849.92" y="0" width="406.08" height="12" fill="#B83226"/>
+
+  <!-- Atomic Horizon zero-drift lockup -->
+  <line x1="140" y1="218" x2="310" y2="218" stroke="#B83226" stroke-width="5" stroke-linecap="square"/>
+  <line x1="310" y1="218" x2="2116" y2="218" stroke="#164231" stroke-width="5" stroke-linecap="square"/>
+  <path d="M180 264 L228 134 L276 264 Z" fill="#F8F7F3" stroke="#1A1D1B" stroke-width="6.5" stroke-linejoin="miter"/>
+  <line x1="168" y1="218" x2="288" y2="218" stroke="#1A1D1B" stroke-width="6.5" stroke-linecap="square"/>
+
+  <text x="348" y="190" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="94" fill="#1A1D1B">Asia. From the Inside.</text>
+  <text x="352" y="274" font-family="'DIN Alternate', 'Avenir Next', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="24" letter-spacing="6" fill="#164231">SPORTS AND LIFESTYLE BRAND STRATEGY</text>
+  <text x="2116" y="274" text-anchor="end" font-family="'DIN Alternate', 'Avenir Next', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="22" letter-spacing="5" fill="#4A544E">CONDUIT ASIA  ·  HONG KONG  ·  SHANGHAI</text>
 </svg>

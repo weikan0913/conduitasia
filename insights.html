@@ -26,10 +26,7 @@
     <link rel="alternate" hreflang="zh-Hans" href="https://conduitasia.com/cn-insights.html">
     <link rel="alternate" hreflang="x-default" href="https://conduitasia.com/insights.html">
 
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' fill='%230F0F0F'/%3E%3Cpath d='M9 30L18 6L27 30Z' stroke='%23F2F1EC' stroke-width='1.6' fill='none' stroke-linejoin='round'/%3E%3Cline x1='4' y1='20' x2='32' y2='20' stroke='%23F2F1EC' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=DM+Sans:wght@300;400;500&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' fill='%23F8F7F3'/%3E%3Crect width='29.5' height='3.5' fill='%23164231'/%3E%3Crect x='29.5' width='6.5' height='3.5' fill='%23B83226'/%3E%3Cpath d='M9 31L18 9L27 31Z' stroke='%231A1D1B' stroke-width='2' fill='none' stroke-linejoin='miter'/%3E%3Cline x1='4.5' y1='21.5' x2='31.5' y2='21.5' stroke='%231A1D1B' stroke-width='2' stroke-linecap='square'/%3E%3C/svg%3E">
     <link rel="stylesheet" href="/conduit-visual.css">
     <script type="application/ld+json">
     {
@@ -50,227 +47,227 @@
     </script>
     <style>
         :root {
-            --primary-dark: #0F0F0F;
-            --card-dark: #1A1A1A;
-            --warm-white: #F2F1EC;
-            --mid-gray: #888880;
-            --dusty-violet: #7D6B8A;
-            --dusty-violet-text: #9E8BB0;
-            --text-light: #F2F1EC;
-            --text-secondary: #B8B7B0;
-            --text-dark: #0F0F0F;
-            --text-muted: #888880;
+            --paper: #F8F7F3;
+            --surface: #FFFFFF;
+            --band: #EFECE4;
+            --ink: #1A1D1B;
+            --sub: #323935;
+            --mute: #4A544E;
+            --pine: #164231;
+            --pine-hover: #103224;
+            --matsuba: #465745;
+            --vermilion: #B83226;
+            --rule: rgba(26, 29, 27, 0.18);
+            --rule-strong: rgba(26, 29, 27, 0.30);
+            --card-border: rgba(26, 29, 27, 0.16);
         }
         * { margin: 0; padding: 0; box-sizing: border-box; }
-        html { scroll-behavior: smooth; font-size: 16px; }
-        [id] { scroll-margin-top: 96px; }
+        html { scroll-behavior: smooth; font-size: 16px; overflow-x: clip; }
+        [id] { scroll-margin-top: 120px; }
         body {
-            font-family: 'DM Sans', sans-serif;
-            font-weight: 300;
-            background: var(--primary-dark);
-            color: var(--text-light);
+            font-family: 'Avenir Next', 'Helvetica Neue', Arial, sans-serif;
+            font-weight: 400;
+            background: var(--paper);
+            color: var(--ink);
             line-height: 1.7;
             -webkit-font-smoothing: antialiased;
             -moz-osx-font-smoothing: grayscale;
+            overflow-x: clip;
         }
-        .logo-mark { display: inline-block; }
-        .logo-mark svg { height: 32px; width: auto; }
+        .logo-mark { display: inline-flex; align-items: center; }
+        .logo-mark svg { height: 28px; width: auto; display: block; }
 
-        nav {
-            position: fixed; top: 0; left: 0; right: 0; z-index: 100;
-            padding: 24px 48px;
+        nav.site-nav {
+            position: fixed; top: 4px; left: 0; right: 0; z-index: 100;
+            padding: 16px 48px;
             display: flex; justify-content: space-between; align-items: center;
-            background: rgba(15, 15, 15, 0.95);
-            backdrop-filter: blur(12px);
+            background: rgba(248, 247, 243, 0.96);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--card-border);
         }
-        .nav-brand { display: flex; align-items: center; gap: 14px; text-decoration: none; color: var(--text-light); }
-        .nav-brand-text { font-family: 'DM Sans', sans-serif; font-weight: 400; font-size: 13px; letter-spacing: 3px; text-transform: uppercase; color: var(--text-light); }
-        .nav-links { display: flex; align-items: center; gap: 32px; }
-        .nav-link, .nav-contact { font-size: 13px; letter-spacing: 1px; color: var(--mid-gray); text-decoration: none; transition: color 0.3s ease; }
-        .nav-link:hover, .nav-contact:hover { color: var(--dusty-violet); }
-        .nav-link.active { color: var(--text-light); }
+        .nav-brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ink); }
+        .nav-brand-text { font-family: 'Avenir Next', 'Helvetica Neue', Arial, sans-serif; font-weight: 700; font-size: 13px; letter-spacing: 2.5px; text-transform: uppercase; color: var(--ink); }
+        .nav-links { display: flex; align-items: center; gap: 26px; }
+        .nav-link, .nav-contact { font-size: 13px; font-weight: 600; letter-spacing: 0.7px; color: var(--sub); text-decoration: none; padding-bottom: 2px; border-bottom: 2px solid transparent; transition: color 0.25s ease, border-color 0.25s ease; white-space: nowrap; }
+        .nav-link:hover, .nav-contact:hover { color: var(--pine); border-bottom-color: var(--pine); }
+        .nav-link.active { color: var(--pine); font-weight: 700; border-bottom-color: var(--pine); }
+        .nav-contact { color: var(--vermilion); border-bottom-color: var(--vermilion); }
 
-        .hero { padding: 160px 48px 80px; max-width: 1200px; margin: 0 auto; }
-        .hero h1 { font-family: 'Playfair Display', serif; font-weight: 400; font-size: clamp(32px, 4.5vw, 52px); line-height: 1.2; color: var(--text-light); margin-bottom: 24px; max-width: 700px; }
-        .hero-intro { max-width: 620px; font-size: 16px; line-height: 1.8; color: var(--text-secondary); margin-bottom: 18px; }
-        .hero-intro:last-of-type { margin-bottom: 0; }
-        .hero-intro a { color: var(--text-light); text-decoration: none; border-bottom: 1px solid rgba(136, 136, 128, 0.45); transition: color 0.3s ease, border-color 0.3s ease; }
-        .hero-intro a:visited { color: var(--text-light); }
-        .hero-intro a:hover { color: var(--dusty-violet); border-bottom-color: var(--dusty-violet); }
+        .hero { padding: 106px 48px 36px; max-width: 1200px; margin: 0 auto; }
+        .hero h1 { font-family: Georgia, 'Times New Roman', serif; font-weight: 700; font-size: clamp(32px, 4.4vw, 48px); line-height: 1.15; color: var(--ink); margin-bottom: 18px; max-width: 720px; }
 
-        .divider { width: 24px; height: 3px; background: var(--dusty-violet); }
+        .divider { width: 32px; height: 3px; background: var(--pine); }
 
-        .content-section { padding: 80px 48px 0; max-width: 1200px; margin: 0 auto; }
-        .content-section-header { margin-bottom: 40px; }
-        .content-section-header .divider { margin-bottom: 24px; }
-        .section-label { font-size: 11px; letter-spacing: 4px; text-transform: uppercase; color: var(--dusty-violet-text); margin-bottom: 16px; }
-        .subsection-label { font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: rgba(136, 136, 128, 0.85); margin: 40px 0 20px; }
+        .content-section { padding: 64px 48px 0; max-width: 1200px; margin: 0 auto; }
+        .content-section-header { margin-bottom: 36px; }
+        .content-section-header .divider { margin-bottom: 18px; }
+        .section-label { font-family: 'DIN Alternate', 'Menlo', monospace; font-size: 12px; font-weight: 700; letter-spacing: 2.5px; text-transform: uppercase; color: var(--pine); margin-bottom: 14px; }
+        .subsection-label { font-family: 'DIN Alternate', 'Menlo', monospace; font-size: 11.5px; font-weight: 700; letter-spacing: 2.2px; text-transform: uppercase; color: var(--vermilion); margin: 36px 0 12px; }
         .subsection-label:first-of-type { margin-top: 8px; }
-        .selected-intro { font-size: 15px; line-height: 1.75; color: var(--text-secondary); max-width: 680px; margin-bottom: 8px; }
-        .selected-intro a { color: var(--text-light); text-decoration: none; border-bottom: 1px solid rgba(136, 136, 128, 0.45); transition: color 0.3s ease, border-bottom-color 0.3s ease; }
-        .selected-intro a:visited { color: var(--text-light); }
-        .selected-intro a:hover { color: var(--dusty-violet); border-bottom-color: var(--dusty-violet); }
+        .selected-intro { font-size: 15.5px; line-height: 1.75; color: var(--sub); max-width: 680px; margin-bottom: 8px; }
+        .selected-intro a { color: var(--ink); font-weight: 600; text-decoration: none; border-bottom: 1px solid var(--pine); transition: color 0.25s ease, border-color 0.25s ease; }
+        .selected-intro a:visited { color: var(--ink); }
+        .selected-intro a:hover { color: var(--pine); border-bottom-color: var(--vermilion); }
 
-        .articles { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px 36px; }
-        .articles .subsection-label { grid-column: 1 / -1; margin: 16px 0 4px; }
+        .articles { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px 28px; }
+        .articles .subsection-label { grid-column: 1 / -1; margin: 16px 0 4px; padding-bottom: 8px; border-bottom: 2px solid var(--ink); }
         .article-card {
-            display: flex; flex-direction: column; padding: 28px 28px 24px;
-            background: var(--card-dark);
-            border: 1px solid rgba(136, 136, 128, 0.14);
-            text-decoration: none; transition: border-color 0.3s ease, background 0.3s ease;
+            display: flex; flex-direction: column; padding: 26px 24px 22px;
+            background: var(--surface);
+            border: 1px solid var(--card-border);
+            border-top: 2px solid var(--ink);
+            border-radius: 0;
+            text-decoration: none; transition: border-color 0.25s ease;
         }
-        .article-card:hover { background: #1f1f1f; border-color: rgba(125, 107, 138, 0.45); }
-        .article-card h3 { font-family: 'Playfair Display', serif; font-weight: 400; font-size: 21px; line-height: 1.35; color: var(--text-light); margin-bottom: 10px; transition: color 0.3s ease; }
-        .article-card:hover h3 { color: var(--dusty-violet); }
-        .article-card p { font-size: 15px; line-height: 1.7; color: var(--text-secondary); flex: 1; }
-        .article-meta { margin-top: 14px; font-size: 12px; letter-spacing: 0.5px; color: rgba(184, 183, 176, 0.78); }
+        .article-card:hover { border-color: var(--pine); border-top-color: var(--pine); }
+        .article-card h3 { font-family: Georgia, 'Times New Roman', serif; font-weight: 700; font-size: 20px; line-height: 1.32; color: var(--ink); margin-bottom: 10px; transition: color 0.25s ease; }
+        .article-card:hover h3 { color: var(--pine); }
+        .article-card p { font-size: 14.5px; line-height: 1.7; color: var(--sub); flex: 1; }
+        .article-meta { margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--rule); font-family: 'DIN Alternate', 'Menlo', monospace; font-size: 11.5px; font-weight: 700; font-variant-numeric: tabular-nums lining-nums; letter-spacing: 0.6px; color: var(--mute); }
 
-        .also-on { max-width: 1200px; margin: 0 auto; padding: 80px 48px 0; }
-        .also-on-inner { padding-top: 48px; border-top: 1px solid rgba(136, 136, 128, 0.15); }
-        .also-on p { font-size: 15px; line-height: 1.8; color: var(--text-secondary); max-width: 680px; }
-        .also-on a { color: var(--text-light); text-decoration: none; border-bottom: 1px solid var(--dusty-violet); transition: color 0.3s ease; }
-        .also-on a:hover { color: var(--dusty-violet); }
+        .subscribe-line { max-width: 1200px; margin: 0 auto; padding: 24px 48px 0; }
+        .subscribe-line p { font-size: 15px; line-height: 1.7; color: var(--sub); }
+        .subscribe-line a { color: var(--ink); font-weight: 600; text-decoration: none; border-bottom: 1px solid var(--pine); transition: color 0.25s ease; }
+        .subscribe-line a:hover { color: var(--pine); border-bottom-color: var(--vermilion); }
 
-
-        .subscribe-line { max-width: 1200px; margin: 0 auto; padding: 28px 48px 0; }
-        .subscribe-line p { font-size: 15px; line-height: 1.7; color: var(--text-secondary); }
-        .subscribe-line a { color: var(--text-light); text-decoration: none; border-bottom: 1px solid var(--dusty-violet); transition: color 0.3s ease; }
-        .subscribe-line a:hover { color: var(--dusty-violet); }
-
-        .compact-list { display: flex; flex-direction: column; gap: 40px; }
+        .compact-list { display: flex; flex-direction: column; gap: 36px; }
         .compact-group { display: flex; flex-direction: column; }
-        .compact-group-label { font-size: 12px; letter-spacing: 1.5px; color: rgba(184, 183, 176, 0.85); margin-bottom: 4px; }
-        .compact-item { display: block; padding: 16px 0; border-bottom: 1px solid rgba(136, 136, 128, 0.15); text-decoration: none; transition: color 0.3s ease; }
-        .compact-item:first-of-type { border-top: 1px solid rgba(136, 136, 128, 0.15); }
-        .compact-title { display: block; font-family: 'Playfair Display', serif; font-weight: 400; font-size: 17px; line-height: 1.4; color: var(--text-light); transition: color 0.3s ease; }
-        .compact-item:hover .compact-title { color: var(--dusty-violet); }
-        .compact-item .article-meta { margin-top: 4px; }
+        .compact-group-label { font-family: 'DIN Alternate', 'Menlo', monospace; font-size: 12px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--pine); margin-bottom: 8px; }
+        .compact-item { display: block; padding: 14px 0; border-bottom: 1px solid var(--rule); text-decoration: none; transition: color 0.25s ease; }
+        .compact-item:first-of-type { border-top: 2px solid var(--ink); }
+        .compact-title { display: block; font-family: Georgia, 'Times New Roman', serif; font-weight: 700; font-size: 17px; line-height: 1.38; color: var(--ink); transition: color 0.25s ease; }
+        .compact-item:hover .compact-title { color: var(--pine); }
+        .compact-item .article-meta { margin-top: 4px; padding-top: 0; border-top: none; }
 
-        .newsletter { max-width: 1200px; margin: 0 auto; padding: 80px 48px 0; }
-        .newsletter-inner { padding: 40px 44px 44px; background: var(--card-dark); border: 1px solid rgba(136, 136, 128, 0.18); max-width: 920px; }
+        .newsletter { max-width: 1200px; margin: 0 auto; padding: 56px 48px 0; }
+        .newsletter-inner { padding: 36px 40px 40px; background: var(--surface); border: 1px solid var(--card-border); border-top: 3px solid var(--pine); border-radius: 0; max-width: 920px; }
         .newsletter .section-label { margin-bottom: 14px; }
-        .newsletter h2 { font-family: 'Playfair Display', serif; font-weight: 400; font-size: clamp(22px, 2.6vw, 30px); line-height: 1.3; color: var(--text-light); margin-bottom: 16px; }
-        .newsletter p { font-size: 15px; line-height: 1.8; color: var(--text-secondary); margin-bottom: 28px; }
-        .newsletter p a { color: var(--text-light); text-decoration: none; border-bottom: 1px solid rgba(136, 136, 128, 0.45); transition: color 0.3s ease, border-color 0.3s ease; }
-        .newsletter p a:visited { color: var(--text-light); }
-        .newsletter p a:hover { color: var(--dusty-violet); border-bottom-color: var(--dusty-violet); }
-        .newsletter-cta { display: inline-block; font-size: 13px; letter-spacing: 2px; text-transform: uppercase; color: var(--text-light); text-decoration: none; padding-bottom: 4px; border-bottom: 1px solid var(--dusty-violet); transition: color 0.3s ease; }
-        .newsletter-cta:hover { color: var(--dusty-violet); }
+        .newsletter p { font-size: 15px; line-height: 1.78; color: var(--sub); margin-bottom: 16px; }
+        .newsletter p a { color: var(--ink); font-weight: 600; text-decoration: none; border-bottom: 1px solid var(--pine); }
+        .newsletter p a:hover { color: var(--pine); border-bottom-color: var(--vermilion); }
+        .newsletter-cta { display: inline-block; margin-top: 8px; background: var(--pine); color: #F8F7F3; font-size: 12.5px; font-weight: 600; letter-spacing: 1.6px; text-transform: uppercase; text-decoration: none; padding: 12px 22px; border-radius: 0; transition: background 0.25s ease; }
+        .newsletter-cta:hover { background: var(--pine-hover); color: #FFFFFF; }
 
-        .enquiries { max-width: 1200px; margin: 0 auto; padding: 90px 48px 80px; }
-        .enquiries-inner { padding-top: 48px; border-top: 1px solid rgba(136, 136, 128, 0.15); }
-        .enquiries .divider { margin-bottom: 24px; }
-        .enquiries-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 48px; margin-top: 32px; }
-        .enquiry-block h3 { font-family: 'Playfair Display', serif; font-weight: 400; font-size: 22px; line-height: 1.3; color: var(--text-light); margin-bottom: 14px; }
-        .enquiry-block p { font-size: 15px; line-height: 1.8; color: var(--text-secondary); margin-bottom: 18px; }
-        .enquiry-link { display: inline-block; font-size: 15px; color: var(--text-light); text-decoration: none; padding-bottom: 3px; border-bottom: 1px solid var(--dusty-violet); transition: color 0.3s ease; }
-        .enquiry-link:hover { color: var(--dusty-violet); }
+        .enquiries { max-width: 1200px; margin: 0 auto; padding: 72px 48px 48px; }
+        .enquiries-inner { padding-top: 40px; border-top: 2px solid var(--ink); }
+        .enquiries .divider { margin-bottom: 18px; }
+        .enquiries-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 36px; margin-top: 28px; }
+        .enquiry-block h3 { font-family: Georgia, 'Times New Roman', serif; font-weight: 700; font-size: 21px; line-height: 1.3; color: var(--ink); margin-bottom: 12px; }
+        .enquiry-block p { font-size: 15px; line-height: 1.75; color: var(--sub); margin-bottom: 16px; }
+        .enquiry-link { display: inline-block; font-size: 14px; font-weight: 600; color: var(--ink); text-decoration: none; padding-bottom: 2px; border-bottom: 1px solid var(--pine); transition: color 0.25s ease, border-color 0.25s ease; margin-right: 14px; }
+        .enquiry-link:hover { color: var(--pine); border-bottom-color: var(--vermilion); }
 
-        footer { padding: 80px 48px; max-width: 1200px; margin: 0 auto; }
-        .footer-top { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 60px; }
-        .footer-brand { display: flex; align-items: center; gap: 14px; }
-        .footer-brand-text { font-family: 'DM Sans', sans-serif; font-weight: 400; font-size: 13px; letter-spacing: 3px; text-transform: uppercase; color: var(--text-light); }
-        .footer-contact a { display: block; font-size: 15px; color: var(--text-light); text-decoration: none; margin-bottom: 8px; transition: color 0.3s ease; }
-        .footer-contact a:hover { color: var(--dusty-violet); }
-        .footer-bottom { display: flex; justify-content: space-between; align-items: flex-end; padding-top: 32px; border-top: 1px solid rgba(136, 136, 128, 0.15); }
-        .footer-locations { font-size: 13px; color: var(--mid-gray); letter-spacing: 0.5px; }
-        .footer-media { text-align: right; }
-        .footer-media-label { font-size: 10px; letter-spacing: 3px; text-transform: uppercase; color: var(--dusty-violet); margin-bottom: 8px; }
-        .footer-media-list { font-size: 13px; color: var(--mid-gray); line-height: 1.6; }
-        .footer-compliance { margin-top: 32px; font-size: 11px; line-height: 1.7; color: var(--mid-gray); max-width: 720px; }
-        .footer-compliance a { color: var(--text-light); text-decoration: none; border-bottom: 1px solid rgba(242, 241, 236, 0.35); transition: color 0.3s ease, border-color 0.3s ease; }
-        .footer-compliance a:hover { color: var(--dusty-violet); border-bottom-color: var(--dusty-violet); }
-        .footer-legal { margin-top: 20px; font-size: 11px; color: rgba(184, 183, 176, 0.6); }
+        footer { padding: 56px 48px 64px; max-width: 100%; margin: 48px auto 0; background: var(--band); border-top: 2px solid var(--ink); }
+        footer > * { max-width: 1104px; margin-left: auto; margin-right: auto; }
+        .footer-top { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 44px; }
+        .footer-brand { display: flex; align-items: center; gap: 12px; }
+        .footer-brand-text { font-family: 'Avenir Next', 'Helvetica Neue', Arial, sans-serif; font-weight: 700; font-size: 13px; letter-spacing: 2.5px; text-transform: uppercase; color: var(--ink); }
+        .footer-contact a { display: block; font-size: 14.5px; font-weight: 500; color: var(--sub); text-decoration: none; margin-bottom: 8px; transition: color 0.25s ease; }
+        .footer-contact a:hover { color: var(--pine); text-decoration: underline; text-underline-offset: 3px; }
+        .footer-bottom { display: flex; justify-content: space-between; align-items: flex-end; gap: 28px; padding-top: 24px; border-top: 1px solid var(--rule); }
+        .footer-locations { font-size: 13px; font-weight: 600; color: var(--ink); letter-spacing: 0.5px; white-space: nowrap; }
+        .footer-media { text-align: right; max-width: 720px; }
+        .footer-media-label { font-family: 'DIN Alternate', 'Menlo', monospace; font-size: 11px; font-weight: 700; letter-spacing: 2.5px; text-transform: uppercase; color: var(--pine); margin-bottom: 8px; }
+        .footer-media-list { font-size: 13px; color: var(--mute); line-height: 1.7; }
+        .footer-media-list a { color: var(--sub) !important; text-decoration: none; border-bottom: 1px solid var(--rule-strong) !important; }
+        .footer-media-list a:hover { color: var(--pine) !important; border-bottom-color: var(--pine) !important; }
+        .footer-compliance { margin-top: 24px; font-size: 12px; line-height: 1.7; color: var(--mute); max-width: 720px; }
+        .footer-compliance a { color: var(--ink); font-weight: 600; text-decoration: none; border-bottom: 1px solid var(--pine); }
+        .footer-legal { margin-top: 14px; font-size: 12px; color: var(--mute); }
 
-
-        .insights-hero-lede { max-width: 720px; font-size: 16px; line-height: 1.85; color: var(--text-secondary); margin-bottom: 8px; }
+        .insights-hero-lede { max-width: 720px; font-size: 16.5px; line-height: 1.8; color: var(--sub); margin-bottom: 8px; }
         .insights-fork { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; max-width: 1200px; margin: 0 auto; padding: 8px 48px 40px; }
         .fork-card {
-            display: block; background: var(--card-dark); padding: 40px 36px;
+            display: block; background: var(--surface); padding: 34px 30px;
             text-decoration: none; color: inherit;
-            border: 1px solid rgba(136, 136, 128, 0.16);
-            transition: border-color 0.35s ease, background 0.35s ease;
+            border: 1px solid var(--card-border);
+            border-top: 2px solid var(--pine);
+            border-radius: 0;
+            transition: border-color 0.25s ease;
         }
-        .fork-card:hover { border-color: rgba(125, 107, 138, 0.65); background: rgba(26, 26, 26, 0.85); }
-        .fork-card h2 { font-family: 'Playfair Display', serif; font-weight: 400; font-size: clamp(22px, 2.6vw, 30px); line-height: 1.3; color: var(--text-light); margin-bottom: 14px; }
-        .fork-card p { font-size: 15px; line-height: 1.8; color: var(--text-secondary); }
-        .fork-card .fork-cta { display: inline-block; margin-top: 18px; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: var(--dusty-violet); }
+        .fork-card:hover { border-color: var(--pine); border-top-color: var(--vermilion); }
+        .fork-card h2 { font-family: Georgia, 'Times New Roman', serif; font-weight: 700; font-size: clamp(22px, 2.5vw, 28px); line-height: 1.25; color: var(--ink); margin-bottom: 12px; }
+        .fork-card p { font-size: 15px; line-height: 1.75; color: var(--sub); }
+        .fork-card .fork-cta { display: inline-block; margin-top: 16px; font-family: 'DIN Alternate', 'Menlo', monospace; font-size: 12px; font-weight: 700; letter-spacing: 1.6px; text-transform: uppercase; color: var(--pine); }
         .insights-subnav {
-            position: sticky; top: 70px; z-index: 90;
-            background: rgba(15, 15, 15, 0.94); backdrop-filter: blur(10px);
-            border-bottom: 1px solid rgba(136, 136, 128, 0.12);
+            position: sticky; top: 65px; z-index: 90;
+            background: rgba(239, 236, 228, 0.97); backdrop-filter: blur(10px);
+            border-top: 1px solid var(--rule);
+            border-bottom: 1px solid var(--rule-strong);
         }
-        .insights-subnav-inner { max-width: 1200px; margin: 0 auto; padding: 14px 48px; display: flex; flex-wrap: wrap; gap: 12px 28px; }
-        .insights-subnav a { font-size: 12px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--mid-gray); text-decoration: none; transition: color 0.3s ease; }
-        .insights-subnav a:hover { color: var(--text-light); }
+        .insights-subnav-inner { max-width: 1200px; margin: 0 auto; padding: 12px 48px; display: flex; flex-wrap: wrap; gap: 10px 26px; }
+        .insights-subnav a { font-family: 'DIN Alternate', 'Menlo', monospace; font-size: 12px; font-weight: 700; letter-spacing: 1.4px; text-transform: uppercase; color: var(--sub); text-decoration: none; transition: color 0.25s ease; }
+        .insights-subnav a:hover { color: var(--pine); }
         .insights-lane { max-width: 1200px; margin: 0 auto; padding: 56px 48px 0; }
-        .lane-header { margin-bottom: 32px; max-width: 760px; }
-        .lane-header .divider { margin-bottom: 24px; }
-        .lane-header h2 { font-family: 'Playfair Display', serif; font-weight: 400; font-size: clamp(28px, 3.5vw, 40px); line-height: 1.25; color: var(--text-light); margin-bottom: 16px; }
-        .lane-header p { font-size: 15px; line-height: 1.85; color: var(--mid-gray); }
-        .lane-header a { color: var(--text-light); text-decoration: none; border-bottom: 1px solid rgba(136, 136, 128, 0.4); }
-        .lane-header a:hover { color: var(--dusty-violet); border-bottom-color: var(--dusty-violet); }
+        .lane-header { margin-bottom: 28px; max-width: 760px; }
+        .lane-header .divider { margin-bottom: 18px; }
+        .lane-header h2 { font-family: Georgia, 'Times New Roman', serif; font-weight: 700; font-size: clamp(28px, 3.4vw, 38px); line-height: 1.2; color: var(--ink); margin-bottom: 14px; }
+        .lane-header p { font-size: 15.5px; line-height: 1.78; color: var(--sub); }
+        .lane-header a { color: var(--ink); font-weight: 600; text-decoration: none; border-bottom: 1px solid var(--pine); }
+        .lane-header a:hover { color: var(--pine); border-bottom-color: var(--vermilion); }
         .media-archive-en { list-style: none; max-width: 860px; }
-        .media-archive-en li { padding: 22px 0; border-bottom: 1px solid rgba(136, 136, 128, 0.15); }
-        .media-archive-en li:first-child { border-top: 1px solid rgba(136, 136, 128, 0.15); }
-        .ma-date { display: block; font-size: 10px; letter-spacing: 2.5px; text-transform: uppercase; color: var(--dusty-violet); margin-bottom: 8px; }
-        .ma-outlet { display: block; font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; color: rgba(136, 136, 128, 0.9); margin-bottom: 8px; }
-        .media-archive-en .ma-title { font-family: 'Playfair Display', serif; font-weight: 400; font-size: 19px; line-height: 1.4; color: var(--text-light); text-decoration: none; border-bottom: none; }
-        a.ma-title:visited { color: var(--text-light); }
-        a.ma-title:hover { color: var(--dusty-violet); }
-        .ma-topic { margin-top: 10px; font-size: 14px; line-height: 1.7; color: var(--mid-gray); max-width: 720px; }
-        .ma-note { margin-top: 8px; font-size: 13px; line-height: 1.65; color: rgba(136, 136, 128, 0.9); }
-        .lane-separator { max-width: 1200px; margin: 72px auto 0; padding: 0 48px; }
-        .lane-separator .line { height: 1px; background: rgba(136, 136, 128, 0.2); }
+        .media-archive-en li { padding: 20px 0; border-bottom: 1px solid var(--rule); }
+        .media-archive-en li:first-child { border-top: 2px solid var(--ink); }
+        .ma-date { display: block; font-family: 'DIN Alternate', 'Menlo', monospace; font-weight: 700; font-variant-numeric: tabular-nums lining-nums; font-size: 12px; letter-spacing: 1.6px; text-transform: uppercase; color: var(--vermilion); margin-bottom: 4px; }
+        .ma-outlet { display: block; font-family: 'DIN Alternate', 'Menlo', monospace; font-size: 11.5px; font-weight: 700; letter-spacing: 1.4px; text-transform: uppercase; color: var(--pine); margin-bottom: 6px; }
+        .media-archive-en .ma-title { font-family: Georgia, 'Times New Roman', serif; font-weight: 700; font-size: 19px; line-height: 1.38; color: var(--ink); text-decoration: none; border-bottom: none; }
+        a.ma-title:visited { color: var(--ink); }
+        a.ma-title:hover { color: var(--pine); }
+        .ma-topic { margin-top: 8px; font-size: 14.5px; line-height: 1.68; color: var(--sub); max-width: 720px; }
+        .ma-note { margin-top: 6px; font-size: 13px; line-height: 1.6; color: var(--mute); }
+        .lane-separator { max-width: 1200px; margin: 56px auto 0; padding: 0 48px; }
+        .lane-separator .line { height: 1px; background: var(--rule); }
         .operator-lane { max-width: 1200px; margin: 0 auto; padding: 56px 48px 0; }
-        .operator-callout { margin-top: 0; padding: 36px 32px; border: 1px solid rgba(136, 136, 128, 0.2); max-width: 760px; }
-        @media (max-width: 768px) {
-            .insights-fork { grid-template-columns: 1fr; padding: 8px 24px 32px; }
-            .fork-card { padding: 32px 24px; }
-            .insights-subnav-inner { padding: 12px 24px; }
-            .insights-lane { padding: 48px 24px 0; }
-            .lane-separator { padding: 0 24px; margin-top: 56px; }
-            .operator-lane { padding: 48px 24px 0; }
-        }
+        .operator-callout { margin-top: 0; padding: 34px 36px; background: var(--band); border: 1px solid var(--card-border); border-top: 3px solid var(--ink); border-radius: 0; max-width: 780px; }
 
-        .fade-in { opacity: 0; transform: translateY(20px); transition: opacity 0.8s ease, transform 0.8s ease; }
+        .fade-in { opacity: 0; transform: translateY(14px); transition: opacity 0.6s ease, transform 0.6s ease; }
         .fade-in.visible { opacity: 1; transform: translateY(0); }
 
         @media (max-width: 768px) {
-            nav { padding: 18px 20px; }
+            nav.site-nav { padding: 14px 20px; flex-wrap: wrap; gap: 8px 12px; }
             .nav-brand-text { font-size: 11px; letter-spacing: 2px; }
-            .nav-links { gap: 18px; }
-            .nav-link { font-size: 12px; }
-            .hero { padding: 120px 24px 60px; }
-            .content-section { padding: 60px 24px 0; }
+            .logo-mark svg { height: 22px; }
+            .nav-links { gap: 14px; }
+            .nav-link, .nav-contact { font-size: 12px; letter-spacing: 0.4px; }
+            .hero { padding: 92px 20px 28px; }
+            .insights-fork { grid-template-columns: 1fr; padding: 8px 20px 28px; }
+            .fork-card { padding: 26px 22px; }
+            .insights-subnav { top: 56px; }
+            .insights-subnav-inner { padding: 10px 20px; gap: 8px 16px; }
+            .insights-lane { padding: 44px 20px 0; }
+            .lane-separator { padding: 0 20px; margin-top: 44px; }
+            .operator-lane { padding: 44px 20px 0; }
+            .operator-callout { padding: 26px 22px; }
+            .content-section { padding: 48px 20px 0; }
             .articles { grid-template-columns: 1fr; gap: 16px; }
-            .article-card { padding: 24px 20px; }
+            .article-card { padding: 22px 20px; }
             .article-card h3 { font-size: 19px; }
-            .also-on { padding: 60px 24px 0; }
-            .subscribe-line { padding: 24px 24px 0; }
-            .compact-list { gap: 32px; }
-            .newsletter { padding: 60px 24px 0; }
-            .newsletter-inner { padding: 28px 24px 32px; }
-            .enquiries { padding: 70px 24px 50px; }
-            .enquiries-grid { grid-template-columns: 1fr; gap: 36px; }
-            footer { padding: 60px 24px; }
-            .footer-top { flex-direction: column; gap: 32px; }
-            .footer-bottom { flex-direction: column; align-items: flex-start; gap: 24px; }
+            .subscribe-line { padding: 20px 20px 0; }
+            .compact-list { gap: 28px; }
+            .newsletter { padding: 44px 20px 0; }
+            .newsletter-inner { padding: 26px 22px 28px; }
+            .enquiries { padding: 56px 20px 40px; }
+            .enquiries-grid { grid-template-columns: 1fr; gap: 32px; }
+            footer { padding: 48px 20px; }
+            .footer-top { flex-direction: column; gap: 28px; }
+            .footer-bottom { flex-direction: column; align-items: flex-start; gap: 20px; }
             .footer-media { text-align: left; }
         }
 
         @media (max-width: 480px) {
+            nav.site-nav { padding: 12px 16px; }
+            .nav-links { gap: 10px; }
             .nav-links a[href*="#newsletter"] { display: none; }
-            .nav-links { gap: 14px; }
+            .nav-link, .nav-contact { font-size: 11.5px; }
         }
     </style>
 </head>
 <body>
     <a class="skip-link" href="#main">Skip to main content</a>
 
-    <nav>
+    <nav class="site-nav" aria-label="Primary navigation">
         <a href="/" class="nav-brand">
-            <span class="logo-mark"><svg viewBox="0 0 160 180" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M22 170 L80 10 L138 170 Z" stroke="#F2F1EC" stroke-width="5" fill="none" stroke-linejoin="round"/><line x1="10" y1="112" x2="150" y2="112" stroke="#F2F1EC" stroke-width="5" stroke-linecap="round"/></svg></span>
+            <span class="logo-mark" aria-hidden="true"><svg viewBox="0 0 160 180" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M22 170 L80 10 L138 170 Z" stroke="#1A1D1B" stroke-width="5" fill="none" stroke-linejoin="miter"/><line x1="10" y1="112" x2="150" y2="112" stroke="#1A1D1B" stroke-width="5" stroke-linecap="square"/></svg></span>
             <span class="nav-brand-text">Conduit Asia</span>
         </a>
         <div class="nav-links">
@@ -284,6 +281,7 @@
 
     <main id="main">
     <section class="hero">
+        <div class="ah-horizon-wrap" aria-hidden="true"><svg class="ah-horizon-svg" viewBox="0 0 960 44" fill="none" xmlns="http://www.w3.org/2000/svg"><line x1="0" y1="26.42" x2="45.2" y2="26.42" stroke="#B83226" stroke-width="2.5" stroke-linecap="square"/><line x1="45.2" y1="26.42" x2="960" y2="26.42" stroke="#164231" stroke-width="2.5" stroke-linecap="square"/><polygon points="15.82,38.6 28,5 40.18,38.6" stroke="#1A1D1B" stroke-width="2.4" stroke-linejoin="miter" fill="none"/><line x1="13.3" y1="26.42" x2="42.7" y2="26.42" stroke="#1A1D1B" stroke-width="2.4" stroke-linecap="square"/></svg></div>
         <h1>Insights</h1>
         <p class="insights-hero-lede">Client work stays confidential. What you can read on this site is our published judgment: third-party press quotes and our own analysis.</p>
     </section>
@@ -484,7 +482,7 @@
         <div class="content-section-header fade-in">
             <div class="divider"></div>
             <div class="section-label">Our Writing</div>
-            <h2 style="font-family:'Playfair Display',serif;font-weight:400;font-size:clamp(26px,3.2vw,36px);line-height:1.3;color:var(--text-light);margin:0 0 16px;max-width:760px">Published analysis</h2>
+            <h2 style="font-family:Georgia,'Times New Roman',serif;font-weight:700;font-size:clamp(26px,3.2vw,36px);line-height:1.25;color:var(--ink);margin:0 0 16px;max-width:760px">Published analysis</h2>
             <p class="selected-intro"><strong>Recent</strong> pulls from the last month on LinkedIn and Substack. <strong>Standouts</strong> keeps longer frameworks. The full list of published pieces is below. Press citations are in <a href="#in-the-media">In the Media</a>.</p>
         </div>
         <div class="articles">
@@ -652,7 +650,7 @@
     <section class="operator-lane" id="operator-read">
         <div class="operator-callout fade-in">
             <div class="section-label">Institutional Subscription</div>
-            <h2 style="font-family:'Playfair Display',serif;font-weight:400;font-size:clamp(22px,2.6vw,28px);line-height:1.3;color:var(--text-light);margin:12px 0 14px">The Operator Read</h2>
+            <h2 style="font-family:Georgia,'Times New Roman',serif;font-weight:700;font-size:clamp(22px,2.6vw,28px);line-height:1.25;color:var(--ink);margin:12px 0 14px">The Operator Read</h2>
             <p class="selected-intro" style="margin-bottom:12px"><em>The Operator Read</em> is Conduit Asia&rsquo;s periodic paid publication for investment and research teams. Separate from public <em>From the Inside</em> analysis.</p>
             <p class="selected-intro">Institutional subscription: <a href="mailto:wei.kan@conduitasia.com?subject=The%20Operator%20Read%20inquiry">wei.kan@conduitasia.com</a></p>
         </div>
@@ -817,7 +815,7 @@
     <footer>
         <div class="footer-top">
             <div class="footer-brand">
-                <span class="logo-mark"><svg viewBox="0 0 160 180" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M22 170 L80 10 L138 170 Z" stroke="#F2F1EC" stroke-width="5" fill="none" stroke-linejoin="round"/><line x1="10" y1="112" x2="150" y2="112" stroke="#F2F1EC" stroke-width="5" stroke-linecap="round"/></svg></span>
+                <span class="logo-mark" aria-hidden="true"><svg viewBox="0 0 160 180" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M22 170 L80 10 L138 170 Z" stroke="#1A1D1B" stroke-width="5" fill="none" stroke-linejoin="miter"/><line x1="10" y1="112" x2="150" y2="112" stroke="#1A1D1B" stroke-width="5" stroke-linecap="square"/></svg></span>
                 <span class="footer-brand-text">Conduit Asia</span>
             </div>
             <div class="footer-contact">
@@ -834,7 +832,7 @@
             <div class="footer-locations">Hong Kong &middot; Shanghai</div>
             <div class="footer-media">
                 <div class="footer-media-label">Media</div>
-                <div class="footer-media-list"><a href="https://jingdaily.com/posts/hyrox-changes-hands-as-rivals-circle" target="_blank" rel="noopener" style="color: var(--mid-gray); text-decoration: none; border-bottom: 1px solid rgba(136,136,128,0.3);">Jing Daily</a> &middot; <a href="https://www.ft.com/content/873ed533-d6b0-4276-94c2-624eb69d306b" target="_blank" rel="noopener" style="color: var(--mid-gray); text-decoration: none; border-bottom: 1px solid rgba(136,136,128,0.3);">Financial Times</a> &middot; <a href="https://www.bloomberg.com/opinion/articles/2026-06-04/nba-star-stephen-curry-can-take-li-ning-global" target="_blank" rel="noopener" style="color: var(--mid-gray); text-decoration: none; border-bottom: 1px solid rgba(136,136,128,0.3);">Bloomberg</a> &middot; <a href="https://www.cnbc.com/2026/07/29/nike-china-sales-decline.html" target="_blank" rel="noopener" style="color: var(--mid-gray); text-decoration: none; border-bottom: 1px solid rgba(136,136,128,0.3);">CNBC</a> &middot; <a href="https://www.wsj.com/business/retail/nike-china-competition-running-shoes-fbd3b8c6" target="_blank" rel="noopener" style="color: var(--mid-gray); text-decoration: none; border-bottom: 1px solid rgba(136,136,128,0.3);">The Wall Street Journal</a> &middot; <a href="https://www.reuters.com/world/china/nikes-china-stumble-exposes-execution-gaps-2026-03-30/" target="_blank" rel="noopener" style="color: var(--mid-gray); text-decoration: none; border-bottom: 1px solid rgba(136,136,128,0.3);">Reuters</a> &middot; <a href="https://www.bbc.com/news/articles/cj9pky3ldddo" target="_blank" rel="noopener" style="color: var(--mid-gray); text-decoration: none; border-bottom: 1px solid rgba(136,136,128,0.3);">BBC</a> &middot; <a href="https://asia.nikkei.com/spotlight/sports/chinese-brands-drop-soccer-star-kylian-mbappe-for-offending-nation" target="_blank" rel="noopener" style="color: var(--mid-gray); text-decoration: none; border-bottom: 1px solid rgba(136,136,128,0.3);">Nikkei Asia</a> &middot; <a href="https://wwd.com/footwear-news/shoe-industry-news/nike-china-strategy-problems-1238919573/" target="_blank" rel="noopener" style="color: var(--mid-gray); text-decoration: none; border-bottom: 1px solid rgba(136,136,128,0.3);">Footwear News</a> &middot; <a href="https://fd.nl/bedrijfsleven/1586687/van-jinjiang-naar-beverly-hills-anta-wil-uitgroeien-tot-een-wereldmerk" target="_blank" rel="noopener" style="color: var(--mid-gray); text-decoration: none; border-bottom: 1px solid rgba(136,136,128,0.3);">Het Financieele Dagblad</a></div>
+                <div class="footer-media-list"><a href="https://jingdaily.com/posts/hyrox-changes-hands-as-rivals-circle" target="_blank" rel="noopener">Jing Daily</a> &middot; <a href="https://www.ft.com/content/873ed533-d6b0-4276-94c2-624eb69d306b" target="_blank" rel="noopener">Financial Times</a> &middot; <a href="https://www.bloomberg.com/opinion/articles/2026-06-04/nba-star-stephen-curry-can-take-li-ning-global" target="_blank" rel="noopener">Bloomberg</a> &middot; <a href="https://www.cnbc.com/2026/07/29/nike-china-sales-decline.html" target="_blank" rel="noopener">CNBC</a> &middot; <a href="https://www.wsj.com/business/retail/nike-china-competition-running-shoes-fbd3b8c6" target="_blank" rel="noopener">The Wall Street Journal</a> &middot; <a href="https://www.reuters.com/world/china/nikes-china-stumble-exposes-execution-gaps-2026-03-30/" target="_blank" rel="noopener">Reuters</a> &middot; <a href="https://www.bbc.com/news/articles/cj9pky3ldddo" target="_blank" rel="noopener">BBC</a> &middot; <a href="https://asia.nikkei.com/spotlight/sports/chinese-brands-drop-soccer-star-kylian-mbappe-for-offending-nation" target="_blank" rel="noopener">Nikkei Asia</a> &middot; <a href="https://wwd.com/footwear-news/shoe-industry-news/nike-china-strategy-problems-1238919573/" target="_blank" rel="noopener">Footwear News</a> &middot; <a href="https://fd.nl/bedrijfsleven/1586687/van-jinjiang-naar-beverly-hills-anta-wil-uitgroeien-tot-een-wereldmerk" target="_blank" rel="noopener">Het Financieele Dagblad</a></div>
             </div>
         </div>
         <div class="footer-compliance">Published work draws only on public information and established analytical frameworks. It contains no confidential client information and no non-public information from former employers. Conduit Asia does not provide investment advice and does not issue ratings on securities.</div>

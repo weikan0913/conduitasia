@@ -25,235 +25,158 @@
     <link rel="alternate" hreflang="zh-Hans" href="https://conduitasia.com/cn-services.html">
     <link rel="alternate" hreflang="x-default" href="https://conduitasia.com/services.html">
 
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' fill='%230F0F0F'/%3E%3Cpath d='M9 30L18 6L27 30Z' stroke='%23F2F1EC' stroke-width='1.6' fill='none' stroke-linejoin='round'/%3E%3Cline x1='4' y1='20' x2='32' y2='20' stroke='%23F2F1EC' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' fill='%23F8F7F3'/%3E%3Crect width='29.5' height='3.5' fill='%23164231'/%3E%3Crect x='29.5' width='6.5' height='3.5' fill='%23B83226'/%3E%3Cpath d='M9 31L18 9L27 31Z' stroke='%231A1D1B' stroke-width='2' fill='none' stroke-linejoin='miter'/%3E%3Cline x1='4.5' y1='21.5' x2='31.5' y2='21.5' stroke='%231A1D1B' stroke-width='2' stroke-linecap='square'/%3E%3C/svg%3E">
     <link rel="stylesheet" href="/conduit-visual.css">
     <style>
         :root {
-            --primary-dark: #0F0F0F;
-            --card-dark: #1A1A1A;
-            --warm-white: #F2F1EC;
-            --mid-gray: #888880;
-            --dusty-violet: #7D6B8A;
-            --dusty-violet-text: #9E8BB0;
-            --text-light: #F2F1EC;
-            --text-secondary: #B8B7B0;
-            --text-dark: #0F0F0F;
-            --text-muted: #888880;
+            --paper: #F8F7F3;
+            --surface: #FFFFFF;
+            --band: #EFECE4;
+            --ink: #1A1D1B;
+            --sub: #323935;
+            --mute: #4A544E;
+            --pine: #164231;
+            --pine-hover: #103224;
+            --matsuba: #465745;
+            --vermilion: #B83226;
+            --rule: rgba(26, 29, 27, 0.18);
+            --rule-strong: rgba(26, 29, 27, 0.30);
+            --card-border: rgba(26, 29, 27, 0.16);
         }
         * { margin: 0; padding: 0; box-sizing: border-box; }
-        html { scroll-behavior: smooth; font-size: 16px; }
+        html { scroll-behavior: smooth; font-size: 16px; overflow-x: clip; }
         [id] { scroll-margin-top: 96px; }
         body {
-            font-family: 'DM Sans', sans-serif;
-            font-weight: 300;
-            background: var(--primary-dark);
-            color: var(--text-light);
+            font-family: 'Avenir Next', 'Helvetica Neue', Arial, sans-serif;
+            font-weight: 400;
+            background: var(--paper);
+            color: var(--ink);
             line-height: 1.7;
             -webkit-font-smoothing: antialiased;
             -moz-osx-font-smoothing: grayscale;
+            overflow-x: clip;
         }
-        .logo-mark { display: inline-block; }
-        .logo-mark svg { height: 32px; width: auto; }
+        .logo-mark { display: inline-flex; align-items: center; }
+        .logo-mark svg { height: 28px; width: auto; display: block; }
 
         nav {
-            position: fixed; top: 0; left: 0; right: 0; z-index: 100;
-            padding: 24px 48px;
+            position: fixed; top: 4px; left: 0; right: 0; z-index: 100;
+            padding: 16px 48px;
             display: flex; justify-content: space-between; align-items: center;
-            background: rgba(15, 15, 15, 0.95);
-            backdrop-filter: blur(12px);
+            background: rgba(248, 247, 243, 0.96);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--card-border);
         }
-        .nav-brand { display: flex; align-items: center; gap: 14px; text-decoration: none; color: var(--text-light); }
-        .nav-brand-text { font-family: 'DM Sans', sans-serif; font-weight: 400; font-size: 13px; letter-spacing: 3px; text-transform: uppercase; color: var(--text-light); }
-        .nav-links { display: flex; align-items: center; gap: 32px; }
-        .nav-link, .nav-contact { font-size: 13px; letter-spacing: 1px; color: var(--mid-gray); text-decoration: none; transition: color 0.3s ease; }
-        .nav-link:hover, .nav-contact:hover { color: var(--dusty-violet); }
-        .nav-link.active { color: var(--text-light); }
+        .nav-brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ink); }
+        .nav-brand-text { font-family: 'Avenir Next', 'Helvetica Neue', Arial, sans-serif; font-weight: 700; font-size: 13px; letter-spacing: 2.5px; text-transform: uppercase; color: var(--ink); }
+        .nav-links { display: flex; align-items: center; gap: 28px; }
+        .nav-link, .nav-contact { font-size: 13px; font-weight: 600; letter-spacing: 0.8px; color: var(--sub); text-decoration: none; padding-bottom: 2px; border-bottom: 2px solid transparent; transition: color 0.25s ease, border-color 0.25s ease; }
+        .nav-link:hover, .nav-contact:hover { color: var(--pine); border-bottom-color: var(--pine); }
+        .nav-link.active { color: var(--pine); font-weight: 700; border-bottom-color: var(--pine); }
+        .nav-contact { color: var(--vermilion); border-bottom-color: var(--vermilion); }
 
-        .hero { padding: 160px 48px 80px; max-width: 1200px; margin: 0 auto; }
-        .hero h1 { font-family: 'Playfair Display', serif; font-weight: 400; font-size: clamp(36px, 5vw, 56px); line-height: 1.15; color: var(--text-light); margin-bottom: 32px; max-width: 780px; }
-        .hero-intro { max-width: 640px; font-size: 17px; line-height: 1.8; color: var(--text-secondary); margin-bottom: 16px; }
+        .hero { padding: 106px 48px 56px; max-width: 1200px; margin: 0 auto; }
+        .hero h1 { font-family: Georgia, 'Times New Roman', serif; font-weight: 700; font-size: clamp(34px, 4.6vw, 52px); line-height: 1.14; letter-spacing: -0.01em; color: var(--ink); margin-bottom: 24px; max-width: 780px; }
+        .hero-intro { max-width: 660px; font-size: 17px; line-height: 1.75; color: var(--sub); margin-bottom: 16px; }
 
-        .divider { width: 24px; height: 3px; background: var(--dusty-violet); }
+        .divider { width: 32px; height: 3px; background: var(--pine); }
         .section-divider { max-width: 1200px; margin: 0 auto; padding: 0 48px; }
-        .section-divider .line { width: 100%; height: 1px; background: rgba(136, 136, 128, 0.15); }
-        .section-label { font-size: 11px; letter-spacing: 4px; text-transform: uppercase; color: var(--dusty-violet-text); margin-bottom: 16px; }
+        .section-divider .line { width: 100%; height: 1px; background: var(--rule); }
+        .section-label { font-family: 'DIN Alternate', 'Menlo', monospace; font-size: 12px; font-weight: 700; letter-spacing: 2.5px; text-transform: uppercase; color: var(--vermilion); margin-bottom: 14px; }
 
-        .engagements-section { padding: 100px 48px 0; max-width: 1200px; margin: 0 auto; }
-        .engagements-header { margin-bottom: 40px; max-width: 760px; }
-        .engagements-header .divider { margin-bottom: 24px; }
-        .work-list { display: flex; flex-direction: column; }
-        .work-item { padding: 24px 0; border-bottom: 1px solid rgba(136, 136, 128, 0.15); font-family: 'Playfair Display', serif; font-weight: 400; font-size: clamp(18px, 2.2vw, 23px); line-height: 1.4; color: var(--text-light); }
-        .work-item:first-child { border-top: 1px solid rgba(136, 136, 128, 0.15); }
-        .work-note { margin-top: 24px; font-size: 13px; color: var(--mid-gray); letter-spacing: 0.3px; }
+        .ladder-section { padding: 64px 48px 40px; max-width: 1200px; margin: 0 auto; }
+        .ladder-header { margin-bottom: 44px; max-width: 760px; }
+        .ladder-header .divider { margin-bottom: 18px; }
+        .ladder-header .section-label { color: var(--pine); }
+        .section-title { font-family: Georgia, 'Times New Roman', serif; font-weight: 700; font-size: clamp(26px, 3.2vw, 36px); line-height: 1.25; color: var(--ink); margin-bottom: 16px; }
+        .ladder-intro { font-size: 16px; line-height: 1.78; color: var(--sub); }
 
-        .ladder-section { padding: 80px 48px 40px; max-width: 1200px; margin: 0 auto; }
-        .ladder-header { margin-bottom: 56px; max-width: 760px; }
-        .ladder-header .divider { margin-bottom: 24px; }
-        .section-title { font-family: 'Playfair Display', serif; font-weight: 400; font-size: clamp(26px, 3.2vw, 36px); line-height: 1.3; color: var(--text-light); margin-bottom: 20px; }
-        .ladder-intro { font-size: 16px; line-height: 1.8; color: var(--text-secondary); }
+        .ladder { display: flex; flex-direction: column; gap: 20px; }
+        .rung { background: var(--surface); border: 1px solid var(--card-border); border-top: 2px solid var(--ink); border-radius: 0; padding: 40px 44px; display: grid; grid-template-columns: 100px 1fr; gap: 36px; transition: border-color 0.25s ease; }
+        .rung:hover { border-color: var(--pine); border-top-color: var(--pine); }
+        .rung.featured { border-top: 3px solid var(--pine); }
+        .rung-index { font-family: 'DIN Alternate', 'Menlo', monospace; font-weight: 700; font-variant-numeric: tabular-nums lining-nums; font-size: 28px; color: var(--pine); padding-top: 2px; line-height: 1; }
+        .rung-index-label { display: block; font-family: 'Avenir Next', 'Helvetica Neue', Arial, sans-serif; font-size: 10px; font-weight: 700; letter-spacing: 2.5px; text-transform: uppercase; color: var(--mute); margin-top: 8px; }
 
-        /* Category separators */
-        .category-row {
-            display: flex;
-            align-items: center;
-            gap: 20px;
-            padding: 28px 0 20px;
-        }
-        .category-row:first-child { padding-top: 0; }
-        .category-row + .rung { margin-top: 0; }
-        .category-name {
-            font-size: 10px;
-            letter-spacing: 4px;
-            text-transform: uppercase;
-            color: var(--mid-gray);
-            font-weight: 400;
-            white-space: nowrap;
-        }
-        .category-rule {
-            flex: 1;
-            height: 1px;
-            background: rgba(136, 136, 128, 0.15);
-        }
-        .category-note {
-            font-size: 12px;
-            color: rgba(184, 183, 176, 0.68);
-            letter-spacing: 0.3px;
-        }
+        .rung-body h2, .rung-body h3 { font-family: Georgia, 'Times New Roman', serif; font-weight: 700; font-size: 26px; line-height: 1.25; color: var(--ink); margin-bottom: 16px; }
+        .rung-stage { font-family: 'DIN Alternate', 'Menlo', monospace; font-size: 11.5px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--pine); margin-bottom: 8px; }
+        .rung-lead { font-size: 15.5px; line-height: 1.78; color: var(--sub); margin-bottom: 18px; max-width: 680px; }
+        .rung-lead strong { color: var(--ink); font-weight: 700; }
 
-        .ladder { display: flex; flex-direction: column; gap: 18px; }
-        .rung { background: var(--card-dark); border: 1px solid rgba(136, 136, 128, 0.14); padding: 52px 52px; display: grid; grid-template-columns: 160px 1fr; gap: 48px; transition: background 0.4s ease, border-color 0.3s ease; }
-        .rung:hover { background: #1f1f1f; border-color: rgba(125, 107, 138, 0.45); }
-        .rung.featured { border-left: 3px solid var(--dusty-violet); padding-left: 50px; }
-        .rung-index { font-family: 'Playfair Display', serif; font-style: italic; font-size: 18px; color: var(--dusty-violet-text); padding-top: 4px; }
-        .rung-index-label { display: block; font-family: 'DM Sans', sans-serif; font-style: normal; font-size: 10px; letter-spacing: 3px; text-transform: uppercase; color: var(--mid-gray); margin-top: 8px; }
+        .suited-for { font-size: 14.5px; line-height: 1.7; color: var(--sub); max-width: 680px; padding-top: 16px; border-top: 1px solid var(--rule); margin-bottom: 0; }
+        .suited-for strong { font-weight: 700; color: var(--ink); }
 
-        .rung-body h2 { font-family: 'Playfair Display', serif; font-weight: 400; font-size: 30px; line-height: 1.25; color: var(--text-light); margin-bottom: 16px; }
-        .rung-body h3 { font-family: 'Playfair Display', serif; font-weight: 400; font-size: 30px; line-height: 1.25; color: var(--text-light); margin-bottom: 16px; }
-        .rung-stage { font-size: 10px; letter-spacing: 3px; text-transform: uppercase; color: var(--dusty-violet-text); margin-bottom: 10px; }
-        .rung-tag { font-size: 10px; letter-spacing: 3px; text-transform: uppercase; color: var(--dusty-violet-text); margin-bottom: 14px; }
-        .rung-lead { font-size: 16px; line-height: 1.8; color: var(--text-light); margin-bottom: 28px; max-width: 640px; }
+        .engagement-note { max-width: 1200px; margin: 36px auto 0; padding: 0 48px; }
+        .engagement-note-inner { background: var(--band); border: 1px solid var(--card-border); border-top: 2px solid var(--ink); border-radius: 0; padding: 26px 30px; max-width: 780px; }
+        .engagement-note p { font-size: 14.5px; line-height: 1.75; color: var(--sub); }
+        .engagement-note p strong { font-weight: 700; color: var(--ink); }
 
-        .spec-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px 48px; margin-bottom: 28px; max-width: 640px; }
-        .spec-item { border-top: 1px solid rgba(136, 136, 128, 0.2); padding-top: 14px; }
-        .spec-label { font-size: 10px; letter-spacing: 2.5px; text-transform: uppercase; color: var(--mid-gray); margin-bottom: 6px; }
-        .spec-value { font-size: 14px; line-height: 1.55; color: var(--text-light); }
+        .cta-section { padding: 80px 48px 64px; max-width: 1200px; margin: 0 auto; }
+        .cta-inner { max-width: 740px; }
+        .cta-inner .divider { margin-bottom: 18px; }
+        .cta-inner .section-label { color: var(--pine); }
+        .cta-title { font-family: Georgia, 'Times New Roman', serif; font-weight: 700; font-size: clamp(28px, 3.6vw, 40px); line-height: 1.22; color: var(--ink); margin-bottom: 22px; }
+        .cta-lead { font-size: 16px; line-height: 1.8; color: var(--sub); margin-bottom: 32px; max-width: 640px; }
+        .cta-lead a, .cta-lead a:link, .cta-lead a:visited { color: var(--ink); font-weight: 600; text-decoration: none; border-bottom: 1px solid var(--pine); transition: color 0.25s ease, border-color 0.25s ease; }
+        .cta-lead a:hover { color: var(--pine); border-bottom-color: var(--vermilion); }
+        .cta-buttons { display: flex; gap: 24px; flex-wrap: wrap; align-items: center; margin-bottom: 24px; }
+        .cta-primary { display: inline-block; background: var(--pine); color: #F8F7F3; font-size: 12.5px; font-weight: 600; letter-spacing: 1.8px; text-transform: uppercase; padding: 14px 28px; text-decoration: none; border: 1px solid var(--pine); border-radius: 0; transition: background 0.25s ease, border-color 0.25s ease; }
+        .cta-primary:hover { background: var(--pine-hover); border-color: var(--pine-hover); color: #FFFFFF; }
 
-        .suited-for { font-size: 14px; line-height: 1.7; color: var(--text-secondary); max-width: 640px; margin-bottom: 0; }
-        .suited-for strong { font-family: 'DM Sans', sans-serif; font-weight: 500; color: var(--text-light); }
+        footer { padding: 56px 48px 64px; max-width: 100%; margin: 24px auto 0; background: var(--band); border-top: 2px solid var(--ink); }
+        footer > * { max-width: 1104px; margin-left: auto; margin-right: auto; }
+        .footer-top { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 44px; }
+        .footer-brand { display: flex; align-items: center; gap: 12px; }
+        .footer-brand-text { font-family: 'Avenir Next', 'Helvetica Neue', Arial, sans-serif; font-weight: 700; font-size: 13px; letter-spacing: 2.5px; text-transform: uppercase; color: var(--ink); }
+        .footer-contact a { display: block; font-size: 14.5px; font-weight: 500; color: var(--sub); text-decoration: none; margin-bottom: 8px; transition: color 0.25s ease; }
+        .footer-contact a:hover { color: var(--pine); text-decoration: underline; text-underline-offset: 3px; }
+        .footer-bottom { display: flex; justify-content: space-between; align-items: flex-end; gap: 28px; padding-top: 24px; border-top: 1px solid var(--rule); }
+        .footer-locations { font-size: 13px; font-weight: 600; color: var(--ink); letter-spacing: 0.5px; white-space: nowrap; }
+        .footer-media { text-align: right; max-width: 720px; }
+        .footer-media-label { font-family: 'DIN Alternate', 'Menlo', monospace; font-size: 11px; font-weight: 700; letter-spacing: 2.5px; text-transform: uppercase; color: var(--pine); margin-bottom: 8px; }
+        .footer-media-list { font-size: 13px; color: var(--mute); line-height: 1.7; }
+        .footer-media-list a { color: var(--sub) !important; text-decoration: none; border-bottom: 1px solid var(--rule-strong) !important; }
+        .footer-media-list a:hover { color: var(--pine) !important; border-bottom-color: var(--pine) !important; }
+        .footer-compliance { margin-top: 24px; font-size: 12px; line-height: 1.7; color: var(--mute); max-width: 720px; }
+        .footer-compliance a { color: var(--ink); font-weight: 600; text-decoration: none; border-bottom: 1px solid var(--pine); }
+        .footer-legal { margin-top: 14px; font-size: 12px; color: var(--mute); }
 
-        .rung-cta { display: inline-block; font-size: 12px; letter-spacing: 2px; text-transform: uppercase; color: var(--text-light); text-decoration: none; padding-bottom: 4px; border-bottom: 1px solid var(--dusty-violet); transition: color 0.3s ease; }
-        .rung-cta:hover { color: var(--dusty-violet); }
-
-        .engagement-note { max-width: 1200px; margin: 40px auto 0; padding: 0 48px; }
-        .engagement-note-inner { background: rgba(125, 107, 138, 0.06); border-left: 2px solid var(--dusty-violet); padding: 28px 32px; max-width: 760px; }
-        .engagement-note p { font-size: 14px; line-height: 1.75; color: var(--text-secondary); }
-        .engagement-note p strong { font-family: 'DM Sans', sans-serif; font-weight: 500; color: var(--text-light); }
-
-        /* How engagements start */
-        .process-section { padding: 100px 48px 0; max-width: 1200px; margin: 0 auto; }
-        .process-header { margin-bottom: 48px; max-width: 760px; }
-        .process-header .divider { margin-bottom: 24px; }
-        .process-intro { font-size: 16px; line-height: 1.8; color: var(--text-secondary); margin-top: 20px; max-width: 600px; }
-
-        .process-paths { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 48px; }
-        .process-path { background: var(--card-dark); border: 1px solid rgba(136, 136, 128, 0.14); padding: 44px 48px; }
-        .process-path-label { font-size: 10px; letter-spacing: 3px; text-transform: uppercase; color: var(--dusty-violet); margin-bottom: 16px; }
-        .process-path h4 { font-family: 'Playfair Display', serif; font-weight: 400; font-size: 22px; color: var(--text-light); margin-bottom: 28px; line-height: 1.3; }
-        .process-steps { list-style: none; }
-        .process-steps li {
-            font-size: 14px;
-            line-height: 1.65;
-            color: var(--text-secondary);
-            padding: 14px 0;
-            border-bottom: 1px solid rgba(136, 136, 128, 0.12);
-            display: flex;
-            gap: 16px;
-            align-items: flex-start;
-        }
-        .process-steps li:first-child { padding-top: 0; }
-        .process-steps li:last-child { border-bottom: none; padding-bottom: 0; }
-        .step-num {
-            font-size: 10px;
-            letter-spacing: 1px;
-            color: var(--dusty-violet);
-            padding-top: 3px;
-            flex-shrink: 0;
-            min-width: 16px;
-        }
-
-        .cta-section { padding: 120px 48px 80px; max-width: 1200px; margin: 0 auto; }
-        .cta-inner { max-width: 720px; }
-        .cta-inner .divider { margin-bottom: 24px; }
-        .cta-title { font-family: 'Playfair Display', serif; font-weight: 400; font-size: clamp(28px, 3.8vw, 44px); line-height: 1.25; color: var(--text-light); margin-bottom: 28px; }
-        .cta-lead { font-size: 16px; line-height: 1.85; color: var(--text-secondary); margin-bottom: 36px; max-width: 620px; }
-        .cta-lead a, .cta-lead a:link, .cta-lead a:visited { color: var(--text-light); text-decoration: none; border-bottom: 1px solid rgba(242, 241, 236, 0.35); transition: color 0.3s ease, border-color 0.3s ease; }
-        .cta-lead a:hover { color: var(--dusty-violet); border-bottom-color: var(--dusty-violet); }
-        .cta-buttons { display: flex; gap: 32px; flex-wrap: wrap; align-items: center; margin-bottom: 40px; }
-        .cta-primary { display: inline-block; background: var(--warm-white); color: var(--text-dark); font-size: 13px; letter-spacing: 2px; text-transform: uppercase; padding: 16px 32px; text-decoration: none; transition: background 0.3s ease, color 0.3s ease; }
-        .cta-primary:hover { background: var(--dusty-violet); color: var(--warm-white); }
-
-        footer { padding: 80px 48px; max-width: 1200px; margin: 0 auto; }
-        .footer-top { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 60px; }
-        .footer-brand { display: flex; align-items: center; gap: 14px; }
-        .footer-brand-text { font-family: 'DM Sans', sans-serif; font-weight: 400; font-size: 13px; letter-spacing: 3px; text-transform: uppercase; color: var(--text-light); }
-        .footer-contact a { display: block; font-size: 15px; color: var(--text-light); text-decoration: none; margin-bottom: 8px; transition: color 0.3s ease; }
-        .footer-contact a:hover { color: var(--dusty-violet); }
-        .footer-bottom { display: flex; justify-content: space-between; align-items: flex-end; padding-top: 32px; border-top: 1px solid rgba(136, 136, 128, 0.15); }
-        .footer-locations { font-size: 13px; color: var(--mid-gray); letter-spacing: 0.5px; }
-        .footer-media { text-align: right; }
-        .footer-media-label { font-size: 10px; letter-spacing: 3px; text-transform: uppercase; color: var(--dusty-violet); margin-bottom: 8px; }
-        .footer-media-list { font-size: 13px; color: var(--mid-gray); line-height: 1.6; }
-        .footer-compliance { margin-top: 32px; font-size: 11px; line-height: 1.7; color: var(--mid-gray); max-width: 720px; }
-        .footer-compliance a { color: var(--text-light); text-decoration: none; border-bottom: 1px solid rgba(242, 241, 236, 0.35); transition: color 0.3s ease, border-color 0.3s ease; }
-        .footer-compliance a:hover { color: var(--dusty-violet); border-bottom-color: var(--dusty-violet); }
-        .footer-legal { margin-top: 20px; font-size: 11px; color: rgba(184, 183, 176, 0.6); }
-
-        .fade-in { opacity: 0; transform: translateY(14px); transition: opacity 0.7s ease, transform 0.7s ease; }
+        .fade-in { opacity: 0; transform: translateY(12px); transition: opacity 0.6s ease, transform 0.6s ease; }
         .fade-in.visible { opacity: 1; transform: translateY(0); }
 
         @media (max-width: 768px) {
-            nav { padding: 18px 20px; }
+            nav { padding: 14px 20px; }
             .nav-brand-text { font-size: 11px; letter-spacing: 2px; }
-            .nav-links { gap: 18px; }
-            .nav-link { font-size: 12px; }
-            .hero { padding: 120px 24px 50px; }
-            .engagements-section { padding: 70px 24px 0; }
-            .ladder-section { padding: 50px 24px 30px; }
-            .rung { grid-template-columns: 1fr; gap: 20px; padding: 40px 28px; }
-            .rung.featured { padding-left: 25px; }
-            .rung-index { padding-top: 0; font-size: 14px; }
-            .rung-body h2, .rung-body h3 { font-size: 24px; }
-            .spec-grid { grid-template-columns: 1fr; gap: 20px; }
-            .engagement-note { padding: 0 24px; }
-            .engagement-note-inner { padding: 24px 24px; }
-            .process-section { padding: 70px 24px 0; }
-            .process-paths { grid-template-columns: 1fr; }
-            .process-path { padding: 36px 28px; }
-            .category-note { display: none; }
-            .cta-section { padding: 80px 24px 50px; }
-            footer { padding: 60px 24px; }
-            .footer-top { flex-direction: column; gap: 32px; }
-            .footer-bottom { flex-direction: column; align-items: flex-start; gap: 24px; }
+            .logo-mark svg { height: 22px; }
+            .nav-links { gap: 16px; }
+            .nav-link, .nav-contact { font-size: 12px; letter-spacing: 0.4px; }
+            .hero { padding: 92px 20px 44px; }
+            .ladder-section { padding: 48px 20px 28px; }
+            .rung { grid-template-columns: 1fr; gap: 14px; padding: 28px 22px; }
+            .rung-index { font-size: 22px; }
+            .rung-body h2, .rung-body h3 { font-size: 22px; }
+            .engagement-note { padding: 0 20px; }
+            .engagement-note-inner { padding: 22px 22px; }
+            .cta-section { padding: 56px 20px 48px; }
+            footer { padding: 48px 20px; }
+            .footer-top { flex-direction: column; gap: 28px; }
+            .footer-bottom { flex-direction: column; align-items: flex-start; gap: 20px; }
             .footer-media { text-align: left; }
-            .section-divider { padding: 0 24px; }
+            .section-divider { padding: 0 20px; }
         }
 
         @media (max-width: 480px) {
-            .nav-links a[href*="#newsletter"] { display: none; }
-            .nav-links { gap: 14px; }
+            nav { padding: 12px 16px; gap: 10px; }
+            .nav-links { gap: 11px; }
+            .nav-link, .nav-contact { font-size: 11.5px; }
         }
     </style>
 </head>
 <body>
-
-<body>
     <a class="skip-link" href="#main">Skip to main content</a>
     <nav aria-label="Primary navigation">
         <a href="/" class="nav-brand">
-            <span class="logo-mark"><svg viewBox="0 0 160 180" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M22 170 L80 10 L138 170 Z" stroke="#F2F1EC" stroke-width="5" fill="none" stroke-linejoin="round"/><line x1="10" y1="112" x2="150" y2="112" stroke="#F2F1EC" stroke-width="5" stroke-linecap="round"/></svg></span>
+            <span class="logo-mark" aria-hidden="true"><svg viewBox="0 0 160 180" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M22 170 L80 10 L138 170 Z" stroke="#1A1D1B" stroke-width="5" fill="none" stroke-linejoin="miter"/><line x1="10" y1="112" x2="150" y2="112" stroke="#1A1D1B" stroke-width="5" stroke-linecap="square"/></svg></span>
             <span class="nav-brand-text">Conduit Asia</span>
         </a>
         <div class="nav-links">
@@ -266,6 +189,7 @@
 
     <main id="main">
     <section class="hero">
+        <div class="ah-horizon-wrap" aria-hidden="true"><svg class="ah-horizon-svg" viewBox="0 0 960 44" fill="none" xmlns="http://www.w3.org/2000/svg"><line x1="0" y1="26.42" x2="45.2" y2="26.42" stroke="#B83226" stroke-width="2.5" stroke-linecap="square"/><line x1="45.2" y1="26.42" x2="960" y2="26.42" stroke="#164231" stroke-width="2.5" stroke-linecap="square"/><polygon points="15.82,38.6 28,5 40.18,38.6" stroke="#1A1D1B" stroke-width="2.4" stroke-linejoin="miter" fill="none"/><line x1="13.3" y1="26.42" x2="42.7" y2="26.42" stroke="#1A1D1B" stroke-width="2.4" stroke-linecap="square"/></svg></div>
         <div class="section-label">Hong Kong &middot; Shanghai</div>
         <h1>How we work with brands and investors.</h1>
         <p class="hero-intro">Every engagement is led directly by Wei Kan and scoped in writing before work begins, with clear deliverables, timelines, and fees. Whether you need a rapid diligence briefing or an ongoing mandate across China and Asia, our core structures are outlined below.</p>
@@ -368,7 +292,7 @@
     <footer>
         <div class="footer-top">
             <div class="footer-brand">
-                <span class="logo-mark"><svg viewBox="0 0 160 180" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M22 170 L80 10 L138 170 Z" stroke="#F2F1EC" stroke-width="5" fill="none" stroke-linejoin="round"/><line x1="10" y1="112" x2="150" y2="112" stroke="#F2F1EC" stroke-width="5" stroke-linecap="round"/></svg></span>
+                <span class="logo-mark" aria-hidden="true"><svg viewBox="0 0 160 180" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M22 170 L80 10 L138 170 Z" stroke="#1A1D1B" stroke-width="5" fill="none" stroke-linejoin="miter"/><line x1="10" y1="112" x2="150" y2="112" stroke="#1A1D1B" stroke-width="5" stroke-linecap="square"/></svg></span>
                 <span class="footer-brand-text">Conduit Asia</span>
             </div>
             <div class="footer-contact">
@@ -385,7 +309,7 @@
             <div class="footer-locations">Hong Kong &middot; Shanghai</div>
             <div class="footer-media">
                 <div class="footer-media-label">Media</div>
-                <div class="footer-media-list"><a href="https://jingdaily.com/posts/hyrox-changes-hands-as-rivals-circle" target="_blank" rel="noopener" style="color: var(--mid-gray); text-decoration: none; border-bottom: 1px solid rgba(136,136,128,0.3);">Jing Daily</a> &middot; <a href="https://www.ft.com/content/873ed533-d6b0-4276-94c2-624eb69d306b" target="_blank" rel="noopener" style="color: var(--mid-gray); text-decoration: none; border-bottom: 1px solid rgba(136,136,128,0.3);">Financial Times</a> &middot; <a href="https://www.bloomberg.com/opinion/articles/2026-06-04/nba-star-stephen-curry-can-take-li-ning-global" target="_blank" rel="noopener" style="color: var(--mid-gray); text-decoration: none; border-bottom: 1px solid rgba(136,136,128,0.3);">Bloomberg</a> &middot; <a href="https://www.cnbc.com/2026/07/29/nike-china-sales-decline.html" target="_blank" rel="noopener" style="color: var(--mid-gray); text-decoration: none; border-bottom: 1px solid rgba(136,136,128,0.3);">CNBC</a> &middot; <a href="https://www.wsj.com/business/retail/nike-china-competition-running-shoes-fbd3b8c6" target="_blank" rel="noopener" style="color: var(--mid-gray); text-decoration: none; border-bottom: 1px solid rgba(136,136,128,0.3);">The Wall Street Journal</a> &middot; <a href="https://www.reuters.com/world/china/nikes-china-stumble-exposes-execution-gaps-2026-03-30/" target="_blank" rel="noopener" style="color: var(--mid-gray); text-decoration: none; border-bottom: 1px solid rgba(136,136,128,0.3);">Reuters</a> &middot; <a href="https://www.bbc.com/news/articles/cj9pky3ldddo" target="_blank" rel="noopener" style="color: var(--mid-gray); text-decoration: none; border-bottom: 1px solid rgba(136,136,128,0.3);">BBC</a> &middot; <a href="https://asia.nikkei.com/spotlight/sports/chinese-brands-drop-soccer-star-kylian-mbappe-for-offending-nation" target="_blank" rel="noopener" style="color: var(--mid-gray); text-decoration: none; border-bottom: 1px solid rgba(136,136,128,0.3);">Nikkei Asia</a> &middot; <a href="https://wwd.com/footwear-news/shoe-industry-news/nike-china-strategy-problems-1238919573/" target="_blank" rel="noopener" style="color: var(--mid-gray); text-decoration: none; border-bottom: 1px solid rgba(136,136,128,0.3);">Footwear News</a> &middot; <a href="https://fd.nl/bedrijfsleven/1586687/van-jinjiang-naar-beverly-hills-anta-wil-uitgroeien-tot-een-wereldmerk" target="_blank" rel="noopener" style="color: var(--mid-gray); text-decoration: none; border-bottom: 1px solid rgba(136,136,128,0.3);">Het Financieele Dagblad</a></div>
+                <div class="footer-media-list"><a href="https://jingdaily.com/posts/hyrox-changes-hands-as-rivals-circle" target="_blank" rel="noopener">Jing Daily</a> &middot; <a href="https://www.ft.com/content/873ed533-d6b0-4276-94c2-624eb69d306b" target="_blank" rel="noopener">Financial Times</a> &middot; <a href="https://www.bloomberg.com/opinion/articles/2026-06-04/nba-star-stephen-curry-can-take-li-ning-global" target="_blank" rel="noopener">Bloomberg</a> &middot; <a href="https://www.cnbc.com/2026/07/29/nike-china-sales-decline.html" target="_blank" rel="noopener">CNBC</a> &middot; <a href="https://www.wsj.com/business/retail/nike-china-competition-running-shoes-fbd3b8c6" target="_blank" rel="noopener">The Wall Street Journal</a> &middot; <a href="https://www.reuters.com/world/china/nikes-china-stumble-exposes-execution-gaps-2026-03-30/" target="_blank" rel="noopener">Reuters</a> &middot; <a href="https://www.bbc.com/news/articles/cj9pky3ldddo" target="_blank" rel="noopener">BBC</a> &middot; <a href="https://asia.nikkei.com/spotlight/sports/chinese-brands-drop-soccer-star-kylian-mbappe-for-offending-nation" target="_blank" rel="noopener">Nikkei Asia</a> &middot; <a href="https://wwd.com/footwear-news/shoe-industry-news/nike-china-strategy-problems-1238919573/" target="_blank" rel="noopener">Footwear News</a> &middot; <a href="https://fd.nl/bedrijfsleven/1586687/van-jinjiang-naar-beverly-hills-anta-wil-uitgroeien-tot-een-wereldmerk" target="_blank" rel="noopener">Het Financieele Dagblad</a></div>
             </div>
         </div>
         <div class="footer-compliance">Published work draws only on public information and established analytical frameworks. It contains no confidential client information and no non-public information from former employers. Conduit Asia does not provide investment advice and does not issue ratings on securities.</div>

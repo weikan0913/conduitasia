@@ -1,13 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1584 396" fill="none" role="img">
   <title>Wei Kan LinkedIn personal banner</title>
-  <rect width="1584" height="396" fill="#0F0F0F"/>
+  <rect width="1584" height="396" fill="#F8F7F3"/>
+  <rect x="0" y="0" width="1298.88" height="10" fill="#164231"/>
+  <rect x="1298.88" y="0" width="285.12" height="10" fill="#B83226"/>
 
-  <rect x="788" y="100" width="44" height="3" fill="#7D6B8A"/>
-  <text x="810" y="146" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="14" letter-spacing="3" fill="#888880">SPORTS AND LIFESTYLE BRAND STRATEGY</text>
-  <text x="810" y="214" text-anchor="middle" font-family="Didot, 'Playfair Display', Georgia, serif" font-size="54" fill="#F2F1EC">Asia. From the Inside.</text>
-  <text x="810" y="256" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#888880">International brands on Asia &#160;&#183;&#160; Asian brands going global</text>
+  <!-- Left-bottom ~420px intentionally kept clear for LinkedIn circular avatar overlap -->
+  <!-- Offset-right Atomic Horizon zero-drift lockup -->
+  <line x1="490" y1="224" x2="640" y2="224" stroke="#B83226" stroke-width="4" stroke-linecap="square"/>
+  <line x1="640" y1="224" x2="1484" y2="224" stroke="#164231" stroke-width="4" stroke-linecap="square"/>
+  <path d="M524 260 L562 156 L600 260 Z" fill="#F8F7F3" stroke="#1A1D1B" stroke-width="5.2" stroke-linejoin="miter"/>
+  <line x1="514" y1="224" x2="610" y2="224" stroke="#1A1D1B" stroke-width="5.2" stroke-linecap="square"/>
 
-  <path d="M1410 226 L1436 150 L1462 226 Z" fill="none" stroke="#F2F1EC" stroke-width="3" stroke-linejoin="round"/>
-  <line x1="1402" y1="198" x2="1470" y2="198" stroke="#F2F1EC" stroke-width="3" stroke-linecap="round"/>
-  <text x="1436" y="262" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" letter-spacing="4" fill="#C9C9C2">CONDUIT ASIA</text>
+  <text x="646" y="138" font-family="'DIN Alternate', 'Avenir Next', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="16" letter-spacing="4" fill="#B83226">CONDUIT ASIA  ·  FROM THE INSIDE</text>
+  <text x="642" y="200" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="60" fill="#1A1D1B">Asia. From the Inside.</text>
+  <text x="646" y="268" font-family="'Avenir Next', 'Helvetica Neue', Arial, sans-serif" font-weight="500" font-size="22" fill="#323935">International brands on Asia  ·  Asian brands going global</text>
+  <text x="1484" y="344" text-anchor="end" font-family="'DIN Alternate', 'Avenir Next', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="15" letter-spacing="3.5" fill="#4A544E">HONG KONG  ·  SHANGHAI  ·  CONDUITASIA.COM</text>
 </svg>

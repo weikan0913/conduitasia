@@ -54,65 +54,73 @@
         ]
     }
     </script>
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' fill='%230F0F0F'/%3E%3Cpath d='M9 30L18 6L27 30Z' stroke='%23F2F1EC' stroke-width='1.6' fill='none' stroke-linejoin='round'/%3E%3Cline x1='4' y1='20' x2='32' y2='20' stroke='%23F2F1EC' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500&family=Noto+Sans+SC:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' fill='%23F8F7F3'/%3E%3Crect width='29.5' height='3.5' fill='%23164231'/%3E%3Crect x='29.5' width='6.5' height='3.5' fill='%23B83226'/%3E%3Cpath d='M9 31L18 9L27 31Z' stroke='%231A1D1B' stroke-width='2' fill='none' stroke-linejoin='miter'/%3E%3Cline x1='4.5' y1='21.5' x2='31.5' y2='21.5' stroke='%231A1D1B' stroke-width='2' stroke-linecap='square'/%3E%3C/svg%3E">
     <link rel="stylesheet" href="conduit-visual.css">
     <link rel="stylesheet" href="cn-shared.css">
     <style>
-        body.cn-page.cn-live .masthead { padding-top: 108px; padding-bottom: 24px; }
-        body.cn-page.cn-live .masthead h1 { font-size: clamp(24px, 2.9vw, 33px); line-height: 1.4; }
+        body.cn-page.cn-live .masthead { padding-top: 100px; padding-bottom: 32px; }
+        body.cn-page.cn-live .masthead h1 { font-size: clamp(26px, 3vw, 36px); line-height: 1.32; font-weight: 700; color: var(--ink); }
         .cn-hero-grid { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(240px, 0.72fr); gap: 56px; align-items: start; }
-        .cn-hero-services { list-style: none; border-top: 1px solid rgba(242, 241, 236, 0.16); max-width: 660px; margin-top: 24px; }
-        .cn-hero-services li { border-bottom: 1px solid rgba(242, 241, 236, 0.12); }
+        .cn-hero-services { list-style: none; border-top: 2px solid var(--ink); max-width: 660px; margin-top: 24px; }
+        .cn-hero-services li { border-bottom: 1px solid var(--rule); }
         .cn-hero-services a {
-            display: grid; grid-template-columns: 30px 1fr; gap: 4px 12px; padding: 13px 0;
+            display: grid; grid-template-columns: 34px 1fr; gap: 4px 12px; padding: 14px 0;
             text-decoration: none; border-bottom: none;
         }
-        .cn-hero-service-num { font-size: 12px; letter-spacing: 1.5px; color: var(--dusty-violet-text); padding-top: 3px; }
-        .cn-hero-service-title { font-family: 'Noto Serif SC', serif; font-size: 17px; font-weight: 400; color: var(--text-light); line-height: 1.4; transition: color 0.25s ease; }
-        .cn-hero-services a:hover .cn-hero-service-title { color: var(--dusty-violet-text); }
-        .cn-hero-service-sub { grid-column: 2; font-size: 13.5px; color: var(--mid-gray); line-height: 1.7; }
-        .cn-hero-links { margin-top: 24px; display: flex; flex-wrap: wrap; gap: 12px 28px; align-items: center; }
-        .cn-hero-links a { font-size: 14px; color: var(--text-light); text-decoration: none; border-bottom: 1px solid var(--dusty-violet-text); padding-bottom: 3px; transition: color 0.25s ease; }
-        .cn-hero-links a.cn-email-link { color: var(--text-secondary); border-bottom-color: rgba(242, 241, 236, 0.28); }
-        .cn-hero-links a:hover { color: var(--dusty-violet-text); }
-        .cn-hero-anchor { padding-top: 6px; padding-left: 32px; border-left: 1px solid rgba(242, 241, 236, 0.14); }
+        .cn-hero-service-num { font-family: var(--font-num); font-size: 14px; font-weight: 700; font-variant-numeric: tabular-nums lining-nums; letter-spacing: 1px; color: var(--pine); padding-top: 2px; }
+        .cn-hero-service-title { font-family: var(--font-zh); font-size: 17px; font-weight: 700; color: var(--ink); line-height: 1.4; transition: color 0.25s ease; }
+        .cn-hero-services a:hover .cn-hero-service-title { color: var(--pine); }
+        .cn-hero-service-sub { grid-column: 2; font-size: 14px; color: var(--sub); line-height: 1.65; }
+        .cn-hero-links { margin-top: 26px; display: flex; flex-wrap: wrap; gap: 14px 28px; align-items: center; }
+        body.cn-page .cn-hero-links a:link,
+        body.cn-page .cn-hero-links a:visited,
+        .cn-hero-links a { font-size: 14px; font-weight: 600; color: #F8F7F3; background: var(--pine); padding: 11px 22px; text-decoration: none; border: 1px solid var(--pine); border-radius: 0; transition: background 0.25s ease, border-color 0.25s ease; }
+        body.cn-page .cn-hero-links a:hover,
+        .cn-hero-links a:hover { background: var(--pine-hover); border-color: var(--pine-hover); color: #FFFFFF; }
+        body.cn-page .cn-hero-links a.cn-email-link:link,
+        body.cn-page .cn-hero-links a.cn-email-link:visited,
+        .cn-hero-links a.cn-email-link { background: transparent; border: none; border-bottom: 1px solid var(--pine); padding: 3px 0; color: var(--ink); font-weight: 500; }
+        body.cn-page .cn-hero-links a.cn-email-link:hover,
+        .cn-hero-links a.cn-email-link:hover { background: transparent; color: var(--pine); border-bottom-color: var(--vermilion); }
+        .cn-hero-anchor { padding-top: 4px; padding-left: 32px; border-left: 1px solid var(--rule); }
         .cn-hero-portrait {
             width: 170px; height: 170px; object-fit: cover; object-position: center 20%;
-            display: block; border: 1px solid rgba(136, 136, 128, 0.28); border-radius: 2px; margin-bottom: 16px;
+            display: block; border: 1px solid var(--card-border); border-radius: 0; margin-bottom: 16px;
         }
-        .cn-hero-anchor-name { font-family: 'Noto Serif SC', serif; font-size: 16px; font-weight: 400; color: var(--text-light); margin-bottom: 8px; }
-        .cn-hero-anchor-bio { font-size: 13.5px; line-height: 1.85; color: var(--text-secondary); margin-bottom: 14px; max-width: 300px; }
-        .cn-hero-anchor-link { font-size: 13px; letter-spacing: 0.5px; }
-        .cn-press-bar { max-width: 1040px; margin: 0 auto; padding: 0 48px; border-top: none !important; }
+        .cn-hero-anchor-name { font-family: var(--font-zh); font-size: 16px; font-weight: 700; color: var(--ink); margin-bottom: 8px; }
+        .cn-hero-anchor-bio { font-size: 14px; line-height: 1.8; color: var(--sub); margin-bottom: 14px; max-width: 300px; }
+        .cn-hero-anchor-link { font-size: 13px; font-weight: 700; color: var(--pine) !important; letter-spacing: 0.4px; border-bottom: 1px solid var(--pine) !important; }
+        .cn-press-bar { max-width: 100%; margin: 0; padding: 0 48px; background: var(--band); border-top: 1px solid var(--rule) !important; border-bottom: 1px solid var(--rule); }
         .cn-press-bar-inner {
-            border-top: 1px solid rgba(242, 241, 236, 0.14);
-            border-bottom: 1px solid rgba(242, 241, 236, 0.14);
+            max-width: 944px;
+            margin: 0 auto;
             padding: 18px 0;
-            font-size: 13.5px; line-height: 1.85; color: var(--text-secondary);
+            font-size: 14px; font-weight: 500; line-height: 1.8; color: var(--sub);
         }
-        .cn-press-bar-inner a { color: var(--text-light); text-decoration: none; border-bottom: 1px solid rgba(242, 241, 236, 0.35); transition: color 0.25s ease, border-color 0.25s ease; }
-        .cn-press-bar-inner a:hover { color: var(--dusty-violet-text); border-bottom-color: var(--dusty-violet-text); }
+        .cn-press-bar-inner a { color: var(--ink); font-weight: 700; text-decoration: none; border-bottom: 1px solid var(--pine); transition: color 0.25s ease, border-color 0.25s ease; }
+        .cn-press-bar-inner a:hover { color: var(--pine); border-bottom-color: var(--vermilion); }
         .cn-path-grid-three { grid-template-columns: repeat(3, 1fr); gap: 20px; }
-        .cn-path-for { font-size: 12px; letter-spacing: 0.5px; color: var(--dusty-violet-text) !important; margin-bottom: 12px; line-height: 1.6; }
+        .cn-path-for { font-size: 12.5px; font-weight: 600; letter-spacing: 0.4px; color: var(--pine) !important; margin-bottom: 12px; line-height: 1.6; }
         .cn-section-link { margin-top: 28px; }
-        .cn-section-link a { font-size: 14px; color: var(--text-light); text-decoration: none; border-bottom: 1px solid var(--dusty-violet-text); padding-bottom: 3px; }
-        .cn-section-link a:hover { color: var(--dusty-violet-text); }
-        .cn-closing-note { font-size: 15.5px; line-height: 2; color: rgba(242, 241, 236, 0.85); max-width: 720px; margin-bottom: 18px; }
-        .cn-closing-note strong { color: var(--text-light); font-weight: 500; }
-        .cn-closing-note a { color: var(--text-light); text-decoration: none; border-bottom: 1px solid rgba(242, 241, 236, 0.35); }
-        .cn-closing-note a:hover { color: var(--dusty-violet-text); border-bottom-color: var(--dusty-violet-text); }
+        .cn-section-link a { font-size: 14px; font-weight: 700; color: var(--ink); text-decoration: none; border-bottom: 2px solid var(--pine); padding-bottom: 3px; }
+        .cn-section-link a:hover { color: var(--pine); border-bottom-color: var(--vermilion); }
+        .cn-closing-note { font-size: 15.5px; line-height: 1.9; color: var(--sub); max-width: 740px; margin-bottom: 18px; }
+        .cn-closing-note strong { color: var(--ink); font-weight: 700; }
+        .cn-closing-note a { color: var(--ink); font-weight: 600; text-decoration: none; border-bottom: 1px solid var(--pine); }
+        .cn-closing-note a:hover { color: var(--pine); border-bottom-color: var(--vermilion); }
         @media (max-width: 960px) {
             .cn-hero-grid { grid-template-columns: 1fr; gap: 36px; }
-            .cn-hero-anchor { padding-left: 0; border-left: none; padding-top: 24px; border-top: 1px solid rgba(242, 241, 236, 0.14); display: flex; align-items: center; gap: 20px; }
+            .cn-hero-anchor { padding-left: 0; border-left: none; padding-top: 24px; border-top: 1px solid var(--rule); display: flex; align-items: center; gap: 20px; }
             .cn-hero-portrait { width: 120px; height: 120px; margin-bottom: 0; flex-shrink: 0; }
             .cn-hero-anchor-bio { max-width: none; margin-bottom: 10px; }
             .cn-path-grid-three { grid-template-columns: 1fr; }
         }
         @media (max-width: 768px) {
-            .cn-press-bar { padding: 0 24px; }
+            .cn-press-bar { padding: 0 20px; }
+        }
+        @media (max-width: 640px) {
+            body.cn-page.cn-live .masthead { padding-top: 124px; }
+            .cn-hero-anchor { flex-direction: column; align-items: flex-start; }
         }
     </style>
 </head>
@@ -120,7 +128,7 @@
     <a class="skip-link" href="#main">跳至正文</a>
     <nav class="site-nav" aria-label="主导航">
         <a href="cn.html" class="nav-brand">
-            <span class="logo-mark" aria-hidden="true"><svg viewBox="0 0 160 180" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M22 170 L80 10 L138 170 Z" stroke="#F2F1EC" stroke-width="5" fill="none" stroke-linejoin="round"/><line x1="10" y1="112" x2="150" y2="112" stroke="#F2F1EC" stroke-width="5" stroke-linecap="round"/></svg></span>
+            <span class="logo-mark" aria-hidden="true"><svg viewBox="0 0 160 180" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M22 170 L80 10 L138 170 Z" stroke="#1A1D1B" stroke-width="5" fill="none" stroke-linejoin="miter"/><line x1="10" y1="112" x2="150" y2="112" stroke="#1A1D1B" stroke-width="5" stroke-linecap="square"/></svg></span>
             <span class="nav-brand-text">Conduit Asia</span>
         </a>
         <div class="nav-links">
@@ -135,6 +143,7 @@
 
     <main id="main">
     <header class="masthead">
+        <div class="ah-horizon-wrap" aria-hidden="true"><svg class="ah-horizon-svg" viewBox="0 0 960 44" fill="none" xmlns="http://www.w3.org/2000/svg"><line x1="0" y1="26.42" x2="45.2" y2="26.42" stroke="#B83226" stroke-width="2.5" stroke-linecap="square"/><line x1="45.2" y1="26.42" x2="960" y2="26.42" stroke="#164231" stroke-width="2.5" stroke-linecap="square"/><polygon points="15.82,38.6 28,5 40.18,38.6" stroke="#1A1D1B" stroke-width="2.4" stroke-linejoin="miter" fill="none"/><line x1="13.3" y1="26.42" x2="42.7" y2="26.42" stroke="#1A1D1B" stroke-width="2.4" stroke-linecap="square"/></svg></div>
         <div class="cn-hero-grid">
             <div>
                 <div class="masthead-tagline">香港 · 上海</div>
@@ -220,6 +229,7 @@
         </div>
     </section>
 
+    <div class="band-wrap">
     <section class="snapshots-section" id="mandate-patterns" style="border-top:none;">
         <div class="divider"></div>
         <div class="section-label">近期服务议题（脱敏）</div>
@@ -242,6 +252,7 @@
             </article>
         </div>
     </section>
+    </div>
 
     <section id="why">
         <div class="divider"></div>
